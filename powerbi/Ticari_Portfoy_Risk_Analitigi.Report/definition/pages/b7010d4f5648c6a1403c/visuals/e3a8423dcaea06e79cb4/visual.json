@@ -1,0 +1,168 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "e3a8423dcaea06e79cb4",
+  "position": {
+    "x": 1032,
+    "y": 284,
+    "z": 900,
+    "height": 772,
+    "width": 864,
+    "tabOrder": 900
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Musteriler"
+                    }
+                  },
+                  "Property": "Musteri_ID"
+                }
+              },
+              "queryRef": "Dim_Musteriler.Musteri_ID",
+              "nativeQueryRef": "Musteri_ID",
+              "displayName": "Müşteri Kodu"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Musteriler"
+                    }
+                  },
+                  "Property": "Sektor"
+                }
+              },
+              "queryRef": "Dim_Musteriler.Sektor",
+              "nativeQueryRef": "Sektor",
+              "displayName": "Sektör"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Musteriler"
+                    }
+                  },
+                  "Property": "Musteri_Segmenti"
+                }
+              },
+              "queryRef": "Dim_Musteriler.Musteri_Segmenti",
+              "nativeQueryRef": "Musteri_Segmenti",
+              "displayName": "Segment"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_ML_Risk"
+                    }
+                  },
+                  "Property": "ML_Risk_Segmenti"
+                }
+              },
+              "queryRef": "Dim_ML_Risk.ML_Risk_Segmenti",
+              "nativeQueryRef": "ML_Risk_Segmenti",
+              "displayName": "LightGBM Risk Sınıfı"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "SVG PD Risk Cubugu"
+                }
+              },
+              "queryRef": "_Measures.SVG PD Risk Cubugu",
+              "nativeQueryRef": "SVG PD Risk Cubugu",
+              "displayName": "Temerrüt Olasılığı (PD)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Kredi Hacmi"
+                }
+              },
+              "queryRef": "_Measures.Toplam Kredi Hacmi",
+              "nativeQueryRef": "Toplam Kredi Hacmi",
+              "displayName": "Kredi Hacmi"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Beklenen Kredi Kaybi (EL)"
+                }
+              },
+              "queryRef": "_Measures.Beklenen Kredi Kaybi (EL)",
+              "nativeQueryRef": "Beklenen Kredi Kaybi (EL)",
+              "displayName": "Beklenen Kayıp (EL)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Beklenen Kredi Kaybi (EL)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Erken Uyarı Müşteri Aksiyon Listesi (Sağ Tık -> Drill through > Müşteri Risk Karnesi)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "815bf74dc9aa5d884c54",
+  "position": {
+    "x": 24,
+    "y": 280,
+    "z": 800,
+    "height": 776,
+    "width": 1872,
+    "tabOrder": 800
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Krediler"
+                    }
+                  },
+                  "Property": "Kredi_ID"
+                }
+              },
+              "queryRef": "Fact_Krediler.Kredi_ID",
+              "nativeQueryRef": "Kredi_ID",
+              "displayName": "Kredi Sözleşme No"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Krediler"
+                    }
+                  },
+                  "Property": "Urun_Tipi"
+                }
+              },
+              "queryRef": "Fact_Krediler.Urun_Tipi",
+              "nativeQueryRef": "Urun_Tipi",
+              "displayName": "Kredi Ürün Tipi"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fact_Krediler"
+                        }
+                      },
+                      "Property": "Kredi_Tutari_TL"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(Fact_Krediler.Kredi_Tutari_TL)",
+              "nativeQueryRef": "Sum of Kredi_Tutari_TL",
+              "displayName": "Kredi Tutarı (TL)"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fact_Krediler"
+                        }
+                      },
+                      "Property": "Yillik_Faiz_Orani"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(Fact_Krediler.Yillik_Faiz_Orani)",
+              "nativeQueryRef": "Sum of Yillik_Faiz_Orani",
+              "displayName": "Yıllık Faiz Oranı (%)"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "Fact_Krediler"
+                        }
+                      },
+                      "Property": "Gecikme_Gunu"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(Fact_Krediler.Gecikme_Gunu)",
+              "nativeQueryRef": "Sum of Gecikme_Gunu",
+              "displayName": "Gecikme Süresi (Gün)"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Krediler"
+                    }
+                  },
+                  "Property": "Kredi_Durumu"
+                }
+              },
+              "queryRef": "Fact_Krediler.Kredi_Durumu",
+              "nativeQueryRef": "Kredi_Durumu",
+              "displayName": "Kredi Statüsü"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Müşteriye Ait Kredi Sözleşmeleri ve Ödeme Performansı Detayı'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

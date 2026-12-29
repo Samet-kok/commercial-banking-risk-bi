@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Ticari_Portfoy_Risk_Analitigi"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "90f868a7-be4a-4c09-abba-e8c502c37bf3"
+  }
+}

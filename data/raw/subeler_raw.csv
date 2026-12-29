@@ -1,0 +1,27 @@
+﻿SISTEM RAPORU: CORE BANKING SUBE TANIMLARI;;;;
+VERI CEKIM TARIHI: 2026-12-29 | KAYNAK: DWH_PROD;;;;
+Sube_Kodu;Bolge_ve_Sube;Sehir;Sube_Muduru_Email;Portfoy_Yoneticisi_Sayisi
+SB01;İç Anadolu | Eskişehir Ticari Şube;Eskişehir;eskisehir.mudur@banka.com;14
+SB02;İç Anadolu | Eskişehir Organize Sanayi Şube;Eskişehir;eskisehir.osb@banka.com;18
+SB03;İç Anadolu | Ankara Kurumsal Şube;Ankara;ankara.kurumsal@banka.com;26
+SB04;İç Anadolu | Ankara Ostim Ticari Şube;Ankara;ankara.ostim@banka.com;22
+SB05;İç Anadolu | Konya Sanayi Şube;Konya;konya.sanayi@banka.com;19
+SB06;İç Anadolu | Kayseri Ticari Şube;Kayseri;kayseri.ticari@banka.com;16
+SB07;Marmara | İstanbul Levent Kurumsal Şube;İstanbul;levent.kurumsal@banka.com;32
+SB08;Marmara | İstanbul Maslak Ticari Şube;İstanbul;maslak.ticari@banka.com;28
+SB09;Marmara | İstanbul İkitelli OSB Şube;İstanbul;ikitelli.osb@banka.com;24
+SB10;Marmara | İstanbul Tuzla Sanayi Şube;İstanbul;tuzla.sanayi@banka.com;21
+SB11;Marmara | Kocaeli Gebze OSB Şube;Kocaeli;gebze.osb@banka.com;25
+SB12;Marmara | Bursa Nilüfer Ticari Şube;Bursa;bursa.nilufer@banka.com;23
+SB13;Ege | İzmir Alsancak Kurumsal Şube;İzmir;izmir.alsancak@banka.com;24
+SB14;Ege | İzmir Kemalpaşa OSB Şube;İzmir;izmir.kemalpasa@banka.com;18
+SB15;Ege | Manisa Organize Sanayi Şube;Manisa;manisa.osb@banka.com;17
+SB16;Ege | Denizli İhracat Ticari Şube;Denizli;denizli.ihracat@banka.com;16
+SB17;Akdeniz | Antalya Kurumsal Şube;Antalya;antalya.kurumsal@banka.com;19
+SB18;Akdeniz | Adana Çukurova Ticari Şube;Adana;adana.ticari@banka.com;17
+SB19;Akdeniz | Mersin Liman Ticari Şube;Mersin;mersin.liman@banka.com;18
+SB20;Güneydoğu Anadolu | Gaziantep OSB Şube;Gaziantep;gaziantep.osb@banka.com;21
+SB21;Karadeniz | Samsun Ticari Şube;Samsun;samsun.ticari@banka.com;14
+SB22;Karadeniz | Trabzon Ticari Şube;Trabzon;trabzon.ticari@banka.com;13
+SB23;Doğu Anadolu | Erzurum Ticari Şube;Erzurum;erzurum.ticari@banka.com;11
+SB24;Doğu Anadolu | Malatya Sanayi Şube;Malatya;malatya.sanayi@banka.com;12

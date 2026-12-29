@@ -1,0 +1,31 @@
+relationship 8a9d9b7e-e127-4de8-8051-71cdc3054fd6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Dim_Musteriler.Musteri_Olma_Tarihi
+	toColumn: LocalDateTable_bb0141fa-6063-40c0-93c1-fc683d1f3be2.Date
+
+relationship AutoDetected_87158529-8c66-455d-90e0-31f71e8c71c8
+	fromColumn: Fact_Krediler.Sube_Kodu
+	toColumn: Dim_Subeler.Sube_Kodu
+
+relationship AutoDetected_cd420634-5328-4b50-8bd3-26a7313bac18
+	fromColumn: Fact_Hedefler.Sube_Kodu
+	toColumn: Dim_Subeler.Sube_Kodu
+
+relationship AutoDetected_995f76e8-83ae-4f9d-9b66-a22efc4b8890
+	fromColumn: Fact_Krediler.Musteri_ID
+	toColumn: Dim_Musteriler.Musteri_ID
+
+relationship AutoDetected_edea97e1-b625-41c8-b43d-76518f669a8e
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Dim_ML_Risk.Musteri_ID
+	toColumn: Dim_Musteriler.Musteri_ID
+
+relationship 7f9c658b-eebf-85ee-4a22-b76e33c1e7a5
+	fromColumn: Fact_Krediler.Kullandirim_Tarihi
+	toColumn: Dim_Tarih.Date
+
+relationship ccf79f9f-d9e8-3d2a-8923-c4ebe506a1e2
+	fromColumn: Fact_Hedefler.Hedef_Tarihi
+	toColumn: Dim_Tarih.Date
+

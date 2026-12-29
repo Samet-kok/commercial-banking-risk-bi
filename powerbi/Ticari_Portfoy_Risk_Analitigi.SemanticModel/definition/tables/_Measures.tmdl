@@ -1,0 +1,196 @@
+table _Measures
+	lineageTag: 9caa4754-44e3-4b24-98bc-59d09be229f6
+
+	measure 'Toplam Kredi Hacmi' = SUM ( Fact_Krediler[Kredi_Tutari_TL] )
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: 80586f80-e868-41b5-b381-f00bdeeb99bb
+
+	measure 'Toplam Kredi Adedi' = COUNTROWS ( Fact_Krediler )
+		formatString: #,0
+		lineageTag: 6aa0ef1a-fec1-4383-936b-b1b526919fd8
+
+	measure 'Aktif Musteri Sayisi' = DISTINCTCOUNT ( Fact_Krediler[Musteri_ID] )
+		formatString: #,0
+		lineageTag: 4ae074ca-504d-4dab-a34e-793ccd01f0d1
+
+	measure 'Yillik Net Faiz Geliri (NII)' =
+			
+			SUMX (
+			    Fact_Krediler,
+			    Fact_Krediler[Kredi_Tutari_TL]
+			        * ( ( Fact_Krediler[Yillik_Faiz_Orani] - Fact_Krediler[Fonlama_Maliyeti_Orani] ) / 100 )
+			)
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: 0d15fe9d-ce50-45c6-a07e-4bd5997cfc5d
+
+	measure 'Agirlikli Net Faiz Marji (NIM %)' =
+			
+			DIVIDE ( [Yillik Net Faiz Geliri (NII)], [Toplam Kredi Hacmi], 0 )
+		formatString: %0.00;-%0.00;%0.00
+		lineageTag: f006ef00-f494-4bdb-8d74-9514d7be4ee9
+
+	measure 'Takipteki Kredi Hacmi (NPL)' =
+			
+			CALCULATE (
+			    [Toplam Kredi Hacmi],
+			    Fact_Krediler[Gecikme_Gunu] >= 90
+			)
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: f2f182ce-ef24-4a27-a042-4048d512819f
+
+	measure 'NPL Orani %' =
+			
+			DIVIDE ( [Takipteki Kredi Hacmi (NPL)], [Toplam Kredi Hacmi], 0 )
+		formatString: %0.00;-%0.00;%0.00
+		lineageTag: f4d15259-ce81-497c-9fa3-70b0aeb271cc
+
+	measure 'Toplam Hedef Hacim' = SUM ( Fact_Hedefler[Hedef_Hacim_TL] )
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: 2a9001e0-96a8-4b0c-978f-a586f33474eb
+
+	measure 'Hedef Gerceklesme %' =
+			
+			DIVIDE ( [Toplam Kredi Hacmi], [Toplam Hedef Hacim], 0 )
+		formatString: %0.0;-%0.0;%0.0
+		lineageTag: 9d18f66d-e735-4a8c-8cc0-7277080e0dee
+
+	measure 'Gecen Yil Kredi Hacmi (PY)' =
+			
+			CALCULATE (
+			    [Toplam Kredi Hacmi],
+			    SAMEPERIODLASTYEAR ( Dim_Tarih[Date] )
+			)
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: dc2bcb0c-cba7-43d0-b258-398b3d6456df
+
+	measure 'YoY Hacim Buyume %' =
+			
+			VAR MevcutHacim = [Toplam Kredi Hacmi]
+			VAR GecenYil = [Gecen Yil Kredi Hacmi (PY)]
+			RETURN
+			    IF (
+			        NOT ISBLANK ( GecenYil ) && GecenYil > 0 && NOT ISBLANK ( MevcutHacim ),
+			        DIVIDE ( MevcutHacim - GecenYil, GecenYil ),
+			        BLANK ()
+			    )
+		formatString: +%0.0;-%0.0;%0.0
+		lineageTag: a50ae397-fc31-4df5-ab42-23a951e2da98
+
+	measure '3 Aylik Hareketli Ortalama' =
+			
+			VAR SonTarih = MAX ( Dim_Tarih[Date] )
+			VAR Son3AyTablosu =
+			    DATESINPERIOD ( Dim_Tarih[Date], SonTarih, -3, MONTH )
+			RETURN
+			    DIVIDE (
+			        CALCULATE ( [Toplam Kredi Hacmi], Son3AyTablosu ),
+			        3
+			    )
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: cebc9117-d1d9-4db0-9502-3392a731099c
+
+	measure 'Beklenen Kredi Kaybi (EL)' =
+			
+			SUMX (
+			    Fact_Krediler,
+			    Fact_Krediler[Kredi_Tutari_TL]
+			        * RELATED ( Dim_ML_Risk[Temerrut_Olasiligi_PD] )
+			        * RELATED ( Dim_ML_Risk[Temerrut_Kayip_Orani_LGD] )
+			)
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: ffdf81de-120e-4c2b-9897-dd0148233c5b
+
+	measure 'Riske Gore Duzeltilmis Net Kar' =
+			
+			[Yillik Net Faiz Geliri (NII)] - [Beklenen Kredi Kaybi (EL)]
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: 89e76009-2c15-49e0-be95-2488f229885b
+
+	measure 'Ortalama Temerrut Olasiligi (PD %)' =
+			
+			AVERAGE ( Dim_ML_Risk[Temerrut_Olasiligi_PD] )
+		formatString: %0.0;-%0.0;%0.0
+		lineageTag: 27f718a4-534b-4894-ab06-f71c3e4e60d5
+
+	measure 'Yuksek Churn Riskli Hacim' =
+			
+			CALCULATE (
+			    [Toplam Kredi Hacmi],
+			    Dim_ML_Risk[Churn_Olasiligi] >= 0.40
+			)
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: f61cbbfd-82a6-4bfd-b9e6-803ee936d131
+
+	measure 'Simule Edilen Beklenen Kayip (EL)' =
+			
+			VAR StresCarpani = 1 + DIVIDE ( 'PD Stres Artisi %'[PD Stres Artisi % Value], 100, 0 )
+			RETURN
+			    SUMX (
+			        Fact_Krediler,
+			        VAR YeniPD = MIN ( 1, RELATED ( Dim_ML_Risk[Temerrut_Olasiligi_PD] ) * StresCarpani )
+			        RETURN
+			            Fact_Krediler[Kredi_Tutari_TL] * YeniPD * RELATED ( Dim_ML_Risk[Temerrut_Kayip_Orani_LGD] )
+			    )
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: b35aeac4-7239-48d1-9a7f-2d4f1a4f1991
+
+	measure 'Simule Edilen Net Kar' =
+			
+			VAR FaizSoku = 'Fonlama Faiz Soku Puan'[Fonlama Faiz Soku Puan Value]
+			VAR SimuleNII =
+			    SUMX (
+			        Fact_Krediler,
+			        Fact_Krediler[Kredi_Tutari_TL]
+			            * ( ( Fact_Krediler[Yillik_Faiz_Orani] - ( Fact_Krediler[Fonlama_Maliyeti_Orani] + FaizSoku ) ) / 100 )
+			    )
+			RETURN
+			    SimuleNII - [Simule Edilen Beklenen Kayip (EL)]
+		formatString: #,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: e40d0708-64d0-4114-8317-afd42241b4d3
+
+	measure 'Stres Senaryosu Kar Farki' =
+			
+			[Simule Edilen Net Kar] - [Riske Gore Duzeltilmis Net Kar]
+		formatString: +#,0 "₺";-#,0 "₺";0 "₺"
+		lineageTag: 0ca890d3-50d1-4e18-be05-dae3644a5297
+
+	measure 'SVG PD Risk Cubugu' =
+			
+			VAR PD = SELECTEDVALUE ( Dim_ML_Risk[Temerrut_Olasiligi_PD], 0 )
+			VAR YuzdeTam = MIN ( 100, ROUND ( PD * 100, 0 ) )
+			VAR DolulukGenislik = ROUND ( YuzdeTam * 1.1, 0 )
+			VAR Renk =
+			    SWITCH (
+			        TRUE (),
+			        PD >= 0.45, "#DC2626",
+			        PD >= 0.22, "#D97706",
+			        "#059669"
+			    )
+			RETURN
+			    "data:image/svg+xml;utf8," &
+			    "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='22'>" &
+			        "<rect x='0' y='4' width='110' height='14' rx='4' fill='#E2E8F0'/>" &
+			        "<rect x='0' y='4' width='" & DolulukGenislik & "' height='14' rx='4' fill='" & Renk & "'/>" &
+			        "<text x='116' y='15' font-family='Segoe UI' font-size='11' font-weight='600' fill='#0F172A'>" & YuzdeTam & "%</text>" &
+			    "</svg>"
+		lineageTag: 84296bf2-12cc-4c6c-a8c2-764111cd27b4
+		dataCategory: ImageUrl
+
+	measure 'Secili Musteri Kodu' = SELECTEDVALUE ( Dim_Musteriler[Musteri_ID], "Tüm Portföy" )
+		lineageTag: 11111111-2222-4333-8444-555555555501
+
+	measure 'Secili Musteri Profili' = SELECTEDVALUE ( Dim_Musteriler[Sektor], "-" ) & "  •  " & SELECTEDVALUE ( Dim_Musteriler[Musteri_Segmenti], "-" )
+		lineageTag: 11111111-2222-4333-8444-555555555502
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

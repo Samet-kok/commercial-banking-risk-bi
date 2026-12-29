@@ -1,0 +1,28 @@
+table 'Fonlama Faiz Soku Puan'
+	lineageTag: 94f603ca-c0ca-49a0-92b0-958e82b78ac1
+
+	measure 'Fonlama Faiz Soku Puan Value' = SELECTEDVALUE('Fonlama Faiz Soku Puan'[Fonlama Faiz Soku Puan], 0)
+		lineageTag: a2de8a81-3584-483b-af5d-27b5f3f7bddd
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Fonlama Faiz Soku Puan'
+		lineageTag: bff0c3af-7350-4c16-b6b0-3206f30fc2b2
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition 'Fonlama Faiz Soku Puan' = calculated
+		mode: import
+		source = GENERATESERIES(-3, 5, 0.5)
+
+	annotation PBI_Id = 466d1997124c48a0be3f605b4f11ecd8
+

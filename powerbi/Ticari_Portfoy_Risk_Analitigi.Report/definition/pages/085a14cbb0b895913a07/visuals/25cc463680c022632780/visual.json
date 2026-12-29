@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "25cc463680c022632780",
+  "position": {
+    "x": 1440,
+    "y": 114,
+    "z": 800,
+    "height": 146,
+    "width": 456,
+    "tabOrder": 800
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Riske Gore Duzeltilmis Net Kar"
+                }
+              },
+              "queryRef": "_Measures.Riske Gore Duzeltilmis Net Kar",
+              "nativeQueryRef": "Riske Gore Duzeltilmis Net Kar",
+              "displayName": "Riske Göre Düzeltilmiş Net Kâr"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

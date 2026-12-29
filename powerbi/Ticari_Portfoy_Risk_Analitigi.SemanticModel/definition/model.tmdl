@@ -1,0 +1,32 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: tr-TR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Dim_Subeler","Dim_Musteriler","Fact_Krediler","Fact_Hedefler","Dim_ML_Risk","_Measures"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Dim_Subeler
+ref table Dim_Musteriler
+ref table DateTableTemplate_ec2295ed-df62-4b3b-98c6-4e9d09d95219
+ref table LocalDateTable_bb0141fa-6063-40c0-93c1-fc683d1f3be2
+ref table Fact_Krediler
+ref table Fact_Hedefler
+ref table Dim_ML_Risk
+ref table Dim_Tarih
+ref table _Measures
+ref table 'Fonlama Faiz Soku Puan'
+ref table 'PD Stres Artisi %'
+ref table 'Analiz Metrigi Secici'
+
+ref role Sube_Muduru_RLS
+
+ref cultureInfo en-US
+

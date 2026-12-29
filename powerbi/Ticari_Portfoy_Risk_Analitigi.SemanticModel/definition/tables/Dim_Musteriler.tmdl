@@ -1,0 +1,116 @@
+table Dim_Musteriler
+	lineageTag: 53c2f758-7537-452f-b433-2359f6d539c9
+
+	column Musteri_ID
+		dataType: string
+		lineageTag: 8c445b4c-4469-4f04-9b67-0269a8017dd6
+		summarizeBy: none
+		sourceColumn: Musteri_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ana_Sube_Kodu
+		dataType: string
+		lineageTag: d71c50e2-cb20-442b-ac4f-ff0554adb1b8
+		summarizeBy: none
+		sourceColumn: Ana_Sube_Kodu
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sektor
+		dataType: string
+		lineageTag: d360c56f-3f80-4562-bc7c-9ab336254223
+		summarizeBy: none
+		sourceColumn: Sektor
+
+		annotation SummarizationSetBy = Automatic
+
+	column Musteri_Segmenti
+		dataType: string
+		lineageTag: c4f6b979-9fcb-4ae0-a85f-4b6e7b06903e
+		summarizeBy: none
+		sourceColumn: Musteri_Segmenti
+
+		annotation SummarizationSetBy = Automatic
+
+	column Musteri_Olma_Tarihi
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 29511622-6040-4d02-ac0d-128618076786
+		summarizeBy: none
+		sourceColumn: Musteri_Olma_Tarihi
+
+		variation Variation
+			isDefault
+			relationship: 8a9d9b7e-e127-4de8-8051-71cdc3054fd6
+			defaultHierarchy: LocalDateTable_bb0141fa-6063-40c0-93c1-fc683d1f3be2.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Yillik_Ciro_TL
+		dataType: int64
+		formatString: 0
+		lineageTag: feb914c1-1f77-4692-8489-def5b95a44b0
+		summarizeBy: sum
+		sourceColumn: Yillik_Ciro_TL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Calisan_Sayisi
+		dataType: int64
+		formatString: 0
+		lineageTag: f04d0907-0ff0-4d46-977e-f0489b70e4a0
+		summarizeBy: sum
+		sourceColumn: Calisan_Sayisi
+
+		annotation SummarizationSetBy = Automatic
+
+	column Findeks_Ticari_Notu
+		dataType: double
+		lineageTag: 2e6d46a5-c5d4-49d0-8561-ed22025764f3
+		summarizeBy: sum
+		sourceColumn: Findeks_Ticari_Notu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Aktif_Urun_Sayisi
+		dataType: int64
+		formatString: 0
+		lineageTag: 3d5559ee-87b6-4a39-bcc0-cf4d07849550
+		summarizeBy: sum
+		sourceColumn: Aktif_Urun_Sayisi
+
+		annotation SummarizationSetBy = Automatic
+
+	column Dijital_Kullanim_Skoru
+		dataType: int64
+		formatString: 0
+		lineageTag: b2a79f5d-7b18-4b98-bd59-5d3701eebebf
+		summarizeBy: sum
+		sourceColumn: Dijital_Kullanim_Skoru
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Musteriler = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\SAMET\Projects\commercial-banking-risk-bi\data\raw\musteriler_raw.csv"),[Delimiter=";", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Musteri_ID", type text}, {"Ana_Sube_Kodu", type text}, {"Sektor", type text}, {"Musteri_Segmenti", type text}, {"Musteri_Olma_Tarihi", type date}, {"Yillik_Ciro_TL", Int64.Type}, {"Calisan_Sayisi", Int64.Type}, {"Findeks_Ticari_Notu", Int64.Type}, {"Aktif_Urun_Sayisi", Int64.Type}, {"Dijital_Kullanim_Skoru", Int64.Type}}),
+				    #"Capitalized Each Word" = Table.TransformColumns(#"Changed Type",{{"Sektor", Text.Proper, type text}}),
+				    #"Trimmed Text" = Table.TransformColumns(#"Capitalized Each Word",{{"Sektor", Text.Trim, type text}}),
+				    #"Capitalized Each Word1" = Table.TransformColumns(#"Trimmed Text",{{"Sektor", Text.Proper, type text}}),
+				    #"Removed Duplicates" = Table.Distinct(#"Capitalized Each Word1", {"Musteri_ID"}),
+				    #"Replaced Value" = Table.ReplaceValue(#"Removed Duplicates",null,715,Replacer.ReplaceValue,{"Findeks_Ticari_Notu"})
+				in
+				    #"Replaced Value"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

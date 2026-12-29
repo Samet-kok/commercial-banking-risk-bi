@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "70760381cd0ba09089b1",
+  "position": {
+    "x": 901,
+    "y": 114,
+    "z": 600,
+    "height": 154,
+    "width": 490,
+    "tabOrder": 600
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Simule Edilen Net Kar"
+                }
+              },
+              "queryRef": "_Measures.Simule Edilen Net Kar",
+              "nativeQueryRef": "Simule Edilen Net Kar",
+              "displayName": "Stres Senaryosu Simüle Net Kâr"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

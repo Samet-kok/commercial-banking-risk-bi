@@ -1,0 +1,102 @@
+table Dim_Tarih
+	lineageTag: 3427a32b-b956-450b-a6d0-25a29a28353b
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Short Date
+		lineageTag: 9f522df7-e3df-4e04-8e4b-775cdd41dae2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Yil
+		formatString: 0
+		lineageTag: 147e1c16-0528-424f-a3fc-9bd6c95f4dfd
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Yil]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ceyrek
+		lineageTag: 2d8931f5-756e-4a28-b888-cc57ce71f5a4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ceyrek]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ay_No
+		formatString: 0
+		lineageTag: 7cbc01d6-5b52-459a-94d3-119286d31b4a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Ay_No]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ay_Adi
+		lineageTag: d23f1d3a-3d5e-4393-895d-8120fd8fb599
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ay_Adi]
+		sortByColumn: Ay_No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ay_Kisa
+		lineageTag: c7b176cf-4d95-44be-b162-c488a3507d67
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ay_Kisa]
+		sortByColumn: Ay_No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Yil_Ay
+		lineageTag: 029f5e86-b116-4d0c-abaa-9a145ae8b1e4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Yil_Ay]
+
+		annotation SummarizationSetBy = Automatic
+
+	column Yil_Ay_Etiket
+		lineageTag: c0cdb943-4585-4a36-8a38-f9c1563de56e
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Yil_Ay_Etiket]
+		sortByColumn: Yil_Ay_Sira
+
+		annotation SummarizationSetBy = Automatic
+
+	column Yil_Ay_Sira
+		formatString: 0
+		lineageTag: 67aecdbf-ef35-447c-8d5e-e2c9a036432a
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Yil_Ay_Sira]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Tarih = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS (
+				    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2026, 12, 31 ) ),
+				    "Yil", YEAR ( [Date] ),
+				    "Ceyrek", "Ç" & QUARTER ( [Date] ),
+				    "Ay_No", MONTH ( [Date] ),
+				    "Ay_Adi", FORMAT ( [Date], "MMMM", "tr-TR" ),
+				    "Ay_Kisa", FORMAT ( [Date], "MMM", "tr-TR" ),
+				    "Yil_Ay", FORMAT ( [Date], "YYYY-MM" ),
+				    "Yil_Ay_Etiket", FORMAT ( [Date], "MMM YYYY", "tr-TR" ),
+				    "Yil_Ay_Sira", YEAR ( [Date] ) * 100 + MONTH ( [Date] )
+				)
+
+	annotation PBI_Id = 28648a885e8e4110988fbec9df61f058
+

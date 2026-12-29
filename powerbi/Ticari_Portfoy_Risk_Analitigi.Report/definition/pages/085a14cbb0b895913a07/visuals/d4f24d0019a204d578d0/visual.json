@@ -1,0 +1,171 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "d4f24d0019a204d578d0",
+  "position": {
+    "x": 24,
+    "y": 276,
+    "z": 900,
+    "height": 420,
+    "width": 1084,
+    "tabOrder": 900
+  },
+  "visual": {
+    "visualType": "lineClusteredColumnComboChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Tarih"
+                    }
+                  },
+                  "Property": "Yil_Ay_Etiket"
+                }
+              },
+              "queryRef": "Dim_Tarih.Yil_Ay_Etiket",
+              "nativeQueryRef": "Yil_Ay_Etiket",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Kredi Hacmi"
+                }
+              },
+              "queryRef": "_Measures.Toplam Kredi Hacmi",
+              "nativeQueryRef": "Toplam Kredi Hacmi"
+            }
+          ]
+        },
+        "Y2": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "3 Aylik Hareketli Ortalama"
+                }
+              },
+              "queryRef": "_Measures.3 Aylik Hareketli Ortalama",
+              "nativeQueryRef": "3 Aylik Hareketli Ortalama"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Hedef Hacim"
+                }
+              },
+              "queryRef": "_Measures.Toplam Hedef Hacim",
+              "nativeQueryRef": "Toplam Hedef Hacim"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Aylık Kredi Kullandırım Hacmi, Şube Hedefi ve 3 Aylık Hareketli Ortalama'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f037957801c010350550",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Tarih"
+              }
+            },
+            "Property": "Yil_Ay_Etiket"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "0e82c6fe4bec81b65103",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Toplam Kredi Hacmi"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "83737280c1aae93eb6d6",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "3 Aylik Hareketli Ortalama"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "370fa9040e38c8310017",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Toplam Hedef Hacim"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

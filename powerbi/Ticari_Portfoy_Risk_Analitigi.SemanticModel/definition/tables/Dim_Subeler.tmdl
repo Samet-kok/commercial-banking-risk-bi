@@ -1,0 +1,71 @@
+table Dim_Subeler
+	lineageTag: 2fbf2e48-6076-41ec-82a1-c97d299c3614
+
+	column Sube_Kodu
+		dataType: string
+		lineageTag: 811f95c4-93af-4206-8c75-8113008e02d1
+		summarizeBy: none
+		sourceColumn: Sube_Kodu
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bolge
+		dataType: string
+		lineageTag: 31e62017-881a-4544-8ab3-b212df7d27ef
+		summarizeBy: none
+		sourceColumn: Bolge
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sube_Adi
+		dataType: string
+		lineageTag: 44befe40-48c0-4063-9cfd-f5e161cb9f6f
+		summarizeBy: none
+		sourceColumn: Sube_Adi
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sehir
+		dataType: string
+		lineageTag: 2d1ce459-135b-4e34-b327-b200851c5721
+		summarizeBy: none
+		sourceColumn: Sehir
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sube_Muduru_Email
+		dataType: string
+		lineageTag: 79dd8203-cfed-4885-89e7-29e1e296071e
+		summarizeBy: none
+		sourceColumn: Sube_Muduru_Email
+
+		annotation SummarizationSetBy = Automatic
+
+	column Portfoy_Yoneticisi_Sayisi
+		dataType: int64
+		formatString: 0
+		lineageTag: c7dc54e4-e204-40d6-89ac-04b773aa5e7f
+		summarizeBy: sum
+		sourceColumn: Portfoy_Yoneticisi_Sayisi
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_Subeler = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\SAMET\Projects\commercial-banking-risk-bi\data\raw\subeler_raw.csv"),[Delimiter=";", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}}),
+				    #"Removed Top Rows" = Table.Skip(#"Changed Type",2),
+				    #"Promoted Headers" = Table.PromoteHeaders(#"Removed Top Rows", [PromoteAllScalars=true]),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Promoted Headers",{{"Sube_Kodu", type text}, {"Bolge_ve_Sube", type text}, {"Sehir", type text}, {"Sube_Muduru_Email", type text}, {"Portfoy_Yoneticisi_Sayisi", Int64.Type}}),
+				    #"Split Column by Delimiter" = Table.SplitColumn(#"Changed Type1", "Bolge_ve_Sube", Splitter.SplitTextByDelimiter(" | ", QuoteStyle.Csv), {"Bolge_ve_Sube.1", "Bolge_ve_Sube.2"}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Split Column by Delimiter",{{"Bolge_ve_Sube.1", type text}, {"Bolge_ve_Sube.2", type text}}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type2",{{"Bolge_ve_Sube.1", "Bolge"}, {"Bolge_ve_Sube.2", "Sube_Adi"}})
+				in
+				    #"Renamed Columns"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

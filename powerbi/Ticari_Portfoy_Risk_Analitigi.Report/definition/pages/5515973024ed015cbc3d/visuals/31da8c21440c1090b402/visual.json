@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "31da8c21440c1090b402",
+  "position": {
+    "x": 8,
+    "y": 8,
+    "z": 100,
+    "height": 284,
+    "width": 384,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Fact_Krediler"
+                    }
+                  },
+                  "Property": "Urun_Tipi"
+                }
+              },
+              "queryRef": "Fact_Krediler.Urun_Tipi",
+              "nativeQueryRef": "Urun_Tipi",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Kredi Hacmi"
+                }
+              },
+              "queryRef": "_Measures.Toplam Kredi Hacmi",
+              "nativeQueryRef": "Toplam Kredi Hacmi"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Toplam Kredi Hacmi"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Şube Kredi Ürün Kırılımı'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

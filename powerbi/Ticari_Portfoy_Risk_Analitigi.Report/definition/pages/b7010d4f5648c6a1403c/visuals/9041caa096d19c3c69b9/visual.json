@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "9041caa096d19c3c69b9",
+  "position": {
+    "x": 396,
+    "y": 114,
+    "z": 500,
+    "height": 154,
+    "width": 489,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Riske Gore Duzeltilmis Net Kar"
+                }
+              },
+              "queryRef": "_Measures.Riske Gore Duzeltilmis Net Kar",
+              "nativeQueryRef": "Riske Gore Duzeltilmis Net Kar",
+              "displayName": "Baz Senaryo Net Kâr (RAROC)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

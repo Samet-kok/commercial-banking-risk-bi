@@ -1,0 +1,26 @@
+table 'PD Stres Artisi %'
+	lineageTag: 427aee92-9854-4c07-a529-2b50dd70bc02
+
+	measure 'PD Stres Artisi % Value' = SELECTEDVALUE('PD Stres Artisi %'[PD Stres Artisi %], 0)
+		formatString: 0
+		lineageTag: a38b08d0-fa46-4d34-865c-a5ee8df044d1
+
+	column 'PD Stres Artisi %'
+		formatString: 0
+		lineageTag: d4c72413-b6eb-4b55-9851-e501881ac322
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'PD Stres Artisi %' = calculated
+		mode: import
+		source = GENERATESERIES(-30, 100, 5)
+
+	annotation PBI_Id = 1be0c3eb13f64e0f95a3cf2282c2a83c
+

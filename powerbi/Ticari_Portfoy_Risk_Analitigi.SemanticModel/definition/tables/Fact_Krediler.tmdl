@@ -1,0 +1,145 @@
+table Fact_Krediler
+	lineageTag: 74ed9bf1-df76-48e1-a660-1d8b0a9c8e4f
+
+	column Kredi_ID
+		dataType: string
+		lineageTag: 280d57c0-d957-4627-bc51-97611f205c25
+		summarizeBy: none
+		sourceColumn: Kredi_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Musteri_ID
+		dataType: string
+		isHidden
+		lineageTag: 098e6ddd-d621-4ff3-9f4f-b76e622a8cef
+		summarizeBy: none
+		sourceColumn: Musteri_ID
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sube_Kodu
+		dataType: string
+		isHidden
+		lineageTag: aa552794-0daf-4c76-a5c3-d8bf815cd0c1
+		summarizeBy: none
+		sourceColumn: Sube_Kodu
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+	column Urun_Tipi
+		dataType: string
+		lineageTag: 091fbb3a-4b47-44dc-8308-734e2be7000a
+		summarizeBy: none
+		sourceColumn: Urun_Tipi
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kullandirim_Tarihi
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 900fabec-7d0c-48a6-9349-a55b2d4098e4
+		summarizeBy: none
+		sourceColumn: Kullandirim_Tarihi
+
+		changedProperty = IsHidden
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Vade_Ay
+		dataType: int64
+		formatString: 0
+		lineageTag: ffc130e1-1e04-4962-b0cb-957df31a6773
+		summarizeBy: sum
+		sourceColumn: Vade_Ay
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kredi_Tutari_TL
+		dataType: int64
+		formatString: 0
+		lineageTag: b4ca48b2-40cc-4aaa-b94a-5c2f46d5c79b
+		summarizeBy: sum
+		sourceColumn: Kredi_Tutari_TL
+
+		annotation SummarizationSetBy = Automatic
+
+	column Yillik_Faiz_Orani
+		dataType: double
+		lineageTag: 91d61ebb-061a-4c80-ae77-8daa0ed79e63
+		summarizeBy: sum
+		sourceColumn: Yillik_Faiz_Orani
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Fonlama_Maliyeti_Orani
+		dataType: double
+		lineageTag: d5ecad00-dd6b-433e-88a3-60d42260127b
+		summarizeBy: sum
+		sourceColumn: Fonlama_Maliyeti_Orani
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Teminat_Karsilama_Orani
+		dataType: double
+		lineageTag: 46309861-735a-4abf-ace8-b0033d8874b9
+		summarizeBy: sum
+		sourceColumn: Teminat_Karsilama_Orani
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Gecikme_Gunu
+		dataType: int64
+		formatString: 0
+		lineageTag: 1f8372e5-c942-44f4-8dcc-1ae3bffb7f5d
+		summarizeBy: sum
+		sourceColumn: Gecikme_Gunu
+
+		annotation SummarizationSetBy = Automatic
+
+	column Kredi_Durumu
+		dataType: string
+		lineageTag: b30151ff-80a8-4b85-a889-001b8124ad64
+		summarizeBy: none
+		sourceColumn: Kredi_Durumu
+
+		annotation SummarizationSetBy = Automatic
+
+	column BDDK_Gecikme_Grubu
+		dataType: string
+		lineageTag: 51ea98c3-155f-4f65-912d-2cdafa6dd62b
+		summarizeBy: none
+		sourceColumn: BDDK_Gecikme_Grubu
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Fact_Krediler = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\SAMET\Projects\commercial-banking-risk-bi\data\raw\kredi_portfoyu_raw.csv"),[Delimiter=";", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Kredi_ID", type text}, {"Musteri_ID", type text}, {"Sube_Kodu", type text}, {"Urun_Tipi", type text}, {"Kullandirim_Tarihi", type date}, {"Vade_Ay", Int64.Type}, {"Kredi_Tutari_TL", Int64.Type}, {"Yillik_Faiz_Orani", type number}, {"Fonlama_Maliyeti_Orani", type number}, {"Teminat_Karsilama_Orani", type number}, {"Gecikme_Gunu", Int64.Type}, {"Kredi_Durumu", type text}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Changed Type", each [Musteri_ID] <> "TEST-999"),
+				    #"Added Conditional Column" = Table.AddColumn(#"Filtered Rows", "BDDK_Gecikme_Grubu", each if [Gecikme_Gunu] = 0 then "0. Standart" else if [Gecikme_Gunu] <= 30 then "1. Erken Uyarı (1-30 Gün)" else if [Gecikme_Gunu] <= 89 then "2. Yakın İzleme (31-89 Gün)" else "3. Takip / NPL (90+ Gün)"),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Added Conditional Column",{{"BDDK_Gecikme_Grubu", type text}})
+				in
+				    #"Changed Type1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

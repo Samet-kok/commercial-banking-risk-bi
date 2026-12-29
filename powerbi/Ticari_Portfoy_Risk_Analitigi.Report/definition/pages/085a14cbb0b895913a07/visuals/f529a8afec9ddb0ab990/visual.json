@@ -1,0 +1,69 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "f529a8afec9ddb0ab990",
+  "position": {
+    "x": 24,
+    "y": 114,
+    "z": 500,
+    "height": 146,
+    "width": 456,
+    "tabOrder": 500
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Kredi Hacmi"
+                }
+              },
+              "queryRef": "_Measures.Toplam Kredi Hacmi",
+              "nativeQueryRef": "Toplam Kredi Hacmi",
+              "displayName": "Toplam Kredi Hacmi"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "YoY Hacim Buyume %"
+                }
+              },
+              "queryRef": "_Measures.YoY Hacim Buyume %",
+              "nativeQueryRef": "YoY Hacim Buyume %",
+              "displayName": "YoY Büyüme"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

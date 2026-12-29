@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "19ac76382ee7d30d2b3d",
+  "position": {
+    "x": 1407,
+    "y": 114,
+    "z": 700,
+    "height": 154,
+    "width": 489,
+    "tabOrder": 700
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Stres Senaryosu Kar Farki"
+                }
+              },
+              "queryRef": "_Measures.Stres Senaryosu Kar Farki",
+              "nativeQueryRef": "Stres Senaryosu Kar Farki",
+              "displayName": "Stres Senaryosu Net Kâr Etkisi"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

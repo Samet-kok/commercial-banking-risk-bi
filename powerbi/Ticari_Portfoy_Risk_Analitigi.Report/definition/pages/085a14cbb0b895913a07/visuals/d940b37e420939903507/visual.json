@@ -1,0 +1,187 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "d940b37e420939903507",
+  "position": {
+    "x": 1124,
+    "y": 276,
+    "z": 1000,
+    "height": 420,
+    "width": 772,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Subeler"
+                    }
+                  },
+                  "Property": "Bolge"
+                }
+              },
+              "queryRef": "Dim_Subeler.Bolge",
+              "nativeQueryRef": "Bolge",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Subeler"
+                    }
+                  },
+                  "Property": "Sube_Adi"
+                }
+              },
+              "queryRef": "Dim_Subeler.Sube_Adi",
+              "nativeQueryRef": "Sube_Adi",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Hedef Hacim"
+                }
+              },
+              "queryRef": "_Measures.Toplam Hedef Hacim",
+              "nativeQueryRef": "Toplam Hedef Hacim",
+              "displayName": "Toplam Hedef Hacim"
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Analiz Metrigi Secici"
+                    }
+                  },
+                  "Property": "Analiz Metrigi Secici"
+                }
+              },
+              "index": 0,
+              "length": 1
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim_Subeler"
+                  }
+                },
+                "Property": "Bolge"
+              }
+            },
+            "direction": "Ascending"
+          },
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Dim_Subeler"
+                  }
+                },
+                "Property": "Sube_Adi"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "visualTooltip": [
+        {
+          "properties": {
+            "section": {
+              "expr": {
+                "Literal": {
+                  "Value": "'5515973024ed015cbc3d'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bölge ve Şube Performansı (Üstten Metrik Seçin • Hover: Ürün Detayı)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "2e1956796c4c0a45dd8d",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Subeler"
+              }
+            },
+            "Property": "Bolge"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "1b9ab830901a4a0ab0e9",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Dim_Subeler"
+              }
+            },
+            "Property": "Sube_Adi"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

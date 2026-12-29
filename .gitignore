@@ -1,0 +1,17 @@
+# Power BI Project (.pbip) local cache & user settings (NEVER commit binary cache)
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# SQLite binary database (reproducible via src/generate_raw_data.py)
+data/bank_core.db
+
+# OS files
+.DS_Store
+Thumbs.db

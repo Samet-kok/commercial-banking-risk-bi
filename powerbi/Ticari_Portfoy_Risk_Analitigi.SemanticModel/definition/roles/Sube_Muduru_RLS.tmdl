@@ -1,0 +1,7 @@
+role Sube_Muduru_RLS
+	modelPermission: read
+
+	tablePermission Dim_Subeler = [Sube_Muduru_Email] = USERPRINCIPALNAME()
+
+	annotation PBI_Id = 340dfd0a69d94453a08bca3366f3b6b5
+

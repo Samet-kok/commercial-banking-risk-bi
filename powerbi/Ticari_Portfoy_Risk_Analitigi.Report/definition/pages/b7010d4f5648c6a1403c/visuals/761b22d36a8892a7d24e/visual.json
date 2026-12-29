@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "761b22d36a8892a7d24e",
+  "position": {
+    "x": 396,
+    "y": 284,
+    "z": 800,
+    "height": 772,
+    "width": 620,
+    "tabOrder": 800
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Dim_Musteriler"
+                    }
+                  },
+                  "Property": "Sektor"
+                }
+              },
+              "queryRef": "Dim_Musteriler.Sektor",
+              "nativeQueryRef": "Sektor",
+              "active": true
+            }
+          ]
+        },
+        "Size": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Toplam Kredi Hacmi"
+                }
+              },
+              "queryRef": "_Measures.Toplam Kredi Hacmi",
+              "nativeQueryRef": "Toplam Kredi Hacmi"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Ortalama Temerrut Olasiligi (PD %)"
+                }
+              },
+              "queryRef": "_Measures.Ortalama Temerrut Olasiligi (PD %)",
+              "nativeQueryRef": "Ortalama Temerrut Olasiligi (PD %)",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Agirlikli Net Faiz Marji (NIM %)"
+                }
+              },
+              "queryRef": "_Measures.Agirlikli Net Faiz Marji (NIM %)",
+              "nativeQueryRef": "Agirlikli Net Faiz Marji (NIM %)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Sektörel Risk vs Getiri Fiyatlama Analizi (X: LightGBM PD % • Y: NIM %)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

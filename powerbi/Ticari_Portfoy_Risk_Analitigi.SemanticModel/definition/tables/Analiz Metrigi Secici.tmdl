@@ -1,0 +1,50 @@
+table 'Analiz Metrigi Secici'
+	lineageTag: 5fdc39bd-c74a-41b5-b6f6-df8936babe13
+
+	column 'Analiz Metrigi Secici'
+		lineageTag: 92552767-e4e8-4bc3-810a-8982fa48927b
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Analiz Metrigi Secici Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Analiz Metrigi Secici Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Analiz Metrigi Secici Fields'
+		isHidden
+		lineageTag: dcae7dcf-6738-4fc0-929f-d497a346ec4c
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Analiz Metrigi Secici Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Analiz Metrigi Secici Order'
+		isHidden
+		formatString: 0
+		lineageTag: 3c2d2b61-1947-4475-bfce-93f9e770a47f
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Analiz Metrigi Secici' = calculated
+		mode: import
+		source =
+				{
+				    ("Toplam Hedef Hacim", NAMEOF('_Measures'[Toplam Hedef Hacim]), 0),
+				    ("Yillik Net Faiz Geliri (NII)", NAMEOF('_Measures'[Yillik Net Faiz Geliri (NII)]), 1),
+				    ("Beklenen Kredi Kaybi (EL)", NAMEOF('_Measures'[Beklenen Kredi Kaybi (EL)]), 2),
+				    ("Riske Gore Duzeltilmis Net Kar", NAMEOF('_Measures'[Riske Gore Duzeltilmis Net Kar]), 3)
+				}
+
+	annotation PBI_Id = 2adcf103f8f344a2956e4d47bad0079d
+

@@ -1,0 +1,152 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 368.16356761264024,
+        "y": 322.34063430462919
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 607.58955223881537,
+            "y": 1932.5805337413221
+          },
+          "nodeIndex": "Dim_ML_Risk",
+          "nodeLineageTag": "da66df14-0bc6-4d14-a141-bbdbd64af221",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 606.83306343077777,
+            "y": 2354.6953469726272
+          },
+          "nodeIndex": "Dim_Musteriler",
+          "nodeLineageTag": "53c2f758-7537-452f-b433-2359f6d539c9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 1078.2660023232263,
+            "y": 2404.925617372458
+          },
+          "nodeIndex": "Dim_Subeler",
+          "nodeLineageTag": "2fbf2e48-6076-41ec-82a1-c97d299c3614",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 1082.820063,
+            "y": 2939.937039372458
+          },
+          "nodeIndex": "Fact_Hedefler",
+          "nodeLineageTag": "061464e9-ef7d-4856-805c-b92bbfab11a2",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 604.26324194368522,
+            "y": 2860.216794372458
+          },
+          "nodeIndex": "Fact_Krediler",
+          "nodeLineageTag": "74ed9bf1-df76-48e1-a660-1d8b0a9c8e4f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 163.081695996784,
+            "y": 2381.2907006725427
+          },
+          "nodeIndex": "Dim_Tarih",
+          "nodeLineageTag": "3427a32b-b956-450b-a6d0-25a29a28353b",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1203.7383670032159,
+            "y": 2045.5320276880261
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "9caa4754-44e3-4b24-98bc-59d09be229f6",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1324.6566710064319,
+            "y": 1761.0987095035939
+          },
+          "nodeIndex": "Fonlama Faiz Soku Puan",
+          "nodeLineageTag": "94f603ca-c0ca-49a0-92b0-958e82b78ac1",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1445.5749750096479,
+            "y": 1510.18964434581
+          },
+          "nodeIndex": "PD Stres Artisi %",
+          "nodeLineageTag": "427aee92-9854-4c07-a529-2b50dd70bc02",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1566.4932790128639,
+            "y": 1252.410123128594
+          },
+          "nodeIndex": "Analiz Metrigi Secici",
+          "nodeLineageTag": "5fdc39bd-c74a-41b5-b6f6-df8936babe13",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 63.287087723234123,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

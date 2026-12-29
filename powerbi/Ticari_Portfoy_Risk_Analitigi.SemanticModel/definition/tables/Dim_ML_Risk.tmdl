@@ -1,0 +1,71 @@
+table Dim_ML_Risk
+	lineageTag: da66df14-0bc6-4d14-a141-bbdbd64af221
+
+	column Musteri_ID
+		dataType: string
+		lineageTag: d15d8657-43de-4d1a-a43e-6c0f258ea99e
+		summarizeBy: none
+		sourceColumn: Musteri_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Temerrut_Olasiligi_PD
+		dataType: double
+		lineageTag: 46a075d4-87c4-4c5a-ba64-31109a8fd456
+		summarizeBy: sum
+		sourceColumn: Temerrut_Olasiligi_PD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Temerrut_Kayip_Orani_LGD
+		dataType: double
+		lineageTag: 86529cbe-9ded-4a67-adc0-901eb90b0007
+		summarizeBy: sum
+		sourceColumn: Temerrut_Kayip_Orani_LGD
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Churn_Olasiligi
+		dataType: double
+		lineageTag: 13eeae92-874f-45aa-b6d5-3a78d36134b9
+		summarizeBy: sum
+		sourceColumn: Churn_Olasiligi
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ML_Risk_Segmenti
+		dataType: string
+		lineageTag: e660c8f2-a3c7-42e5-b0df-b7ed84eb7478
+		summarizeBy: none
+		sourceColumn: ML_Risk_Segmenti
+
+		annotation SummarizationSetBy = Automatic
+
+	column Baskin_Risk_Faktoru
+		dataType: string
+		lineageTag: 1003102d-2e4a-42a6-8c60-579c195078a6
+		summarizeBy: none
+		sourceColumn: Baskin_Risk_Faktoru
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Dim_ML_Risk = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\SAMET\Projects\commercial-banking-risk-bi\data\ml_output\ml_musteri_risk_skorlari.csv"),[Delimiter=";", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Musteri_ID", type text}, {"Temerrut_Olasiligi_PD", type number}, {"Temerrut_Kayip_Orani_LGD", type number}, {"Churn_Olasiligi", type number}, {"ML_Risk_Segmenti", type text}, {"Baskin_Risk_Faktoru", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

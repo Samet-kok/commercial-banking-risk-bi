@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "19edd8b589a392d10ada",
+  "position": {
+    "x": 1572,
+    "y": 114,
+    "z": 700,
+    "height": 150,
+    "width": 324,
+    "tabOrder": 700
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Ortalama Temerrut Olasiligi (PD %)"
+                }
+              },
+              "queryRef": "_Measures.Ortalama Temerrut Olasiligi (PD %)",
+              "nativeQueryRef": "Ortalama Temerrut Olasiligi (PD %)",
+              "displayName": "LightGBM Temerrüt Riski (PD)"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
