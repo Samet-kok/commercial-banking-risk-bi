@@ -21,7 +21,7 @@ tek bir interaktif **Power BI Karar Destek Platformunda** birleştirilmiştir.
 [ Ham ERP CSV & SQLite (bank_core.db) ]
          │
          ├──▶ Python ML Pipeline (src/train_risk_model.py)
-         │      └── 5-Fold Stratified CV LightGBM (PD ROC-AUC: 0.82 | Churn ROC-AUC: 0.76)
+         │      └── 5-Fold Stratified CV LightGBM (PD ROC-AUC: 0.81 | Churn ROC-AUC: 0.76)
          │      └── Çıktı: data/ml_output/ml_musteri_risk_skorlari.csv
          │
          └──▶ Power Query (ETL)

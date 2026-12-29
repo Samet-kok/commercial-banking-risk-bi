@@ -157,13 +157,13 @@ table _Measures
 	measure 'SVG PD Risk Cubugu' =
 			
 			VAR PD = SELECTEDVALUE ( Dim_ML_Risk[Temerrut_Olasiligi_PD], 0 )
-			VAR YuzdeTam = MIN ( 100, ROUND ( PD * 100, 0 ) )
-			VAR DolulukGenislik = ROUND ( YuzdeTam * 1.1, 0 )
+			VAR YuzdeMetin = FORMAT ( PD, "0.0%" )
+			VAR DolulukGenislik = ROUND ( MIN ( 1, PD / 0.25 ) * 110, 0 )
 			VAR Renk =
 			    SWITCH (
 			        TRUE (),
-			        PD >= 0.45, "#DC2626",
-			        PD >= 0.22, "#D97706",
+			        PD >= 0.15, "#DC2626",
+			        PD >= 0.07, "#D97706",
 			        "#059669"
 			    )
 			RETURN
@@ -171,7 +171,7 @@ table _Measures
 			    "<svg xmlns='http://www.w3.org/2000/svg' width='160' height='22'>" &
 			        "<rect x='0' y='4' width='110' height='14' rx='4' fill='#E2E8F0'/>" &
 			        "<rect x='0' y='4' width='" & DolulukGenislik & "' height='14' rx='4' fill='" & Renk & "'/>" &
-			        "<text x='116' y='15' font-family='Segoe UI' font-size='11' font-weight='600' fill='#0F172A'>" & YuzdeTam & "%</text>" &
+			        "<text x='116' y='15' font-family='Segoe UI' font-size='11' font-weight='600' fill='#0F172A'>" & YuzdeMetin & "</text>" &
 			    "</svg>"
 		lineageTag: 84296bf2-12cc-4c6c-a8c2-764111cd27b4
 		dataCategory: ImageUrl

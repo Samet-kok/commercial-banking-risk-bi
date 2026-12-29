@@ -57,13 +57,24 @@ def main() -> None:
     df = build_features_from_sql()
 
     # Gerçekçi Temerrüt (Default) ve Churn hedef etiketleri (eğitim + OOF olasılık tahmini)
-    default_logit = (
-        -2.35
-        + (710 - df["Findeks_Ticari_Notu"]) / 80.0
-        + df["Borc_Ciro_Orani"] * 3.8
+    # Risk sürücüleri: kredi notu, borç/ciro kaldıracı, geçmiş gecikme ve teminat
+    risk_score = (
+        (710 - df["Findeks_Ticari_Notu"]) / 80.0
+        + df["Borc_Ciro_Orani"].clip(upper=1.5) * 1.6
         + (df["Maks_Gecikme_Gunu"] > 30).astype(float) * 1.65
         - (df["Ort_Teminat_Orani"] - 1.0) * 1.15
     )
+    # Sabit terim, portföyün yıllık ortalama temerrüt oranı ticari bankacılık
+    # gerçeklerine (~%4) denk gelecek şekilde kalibre edilir (ikili arama)
+    target_default_rate = 0.04
+    lo, hi = -15.0, 5.0
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        if (1 / (1 + np.exp(-(mid + risk_score)))).mean() > target_default_rate:
+            hi = mid
+        else:
+            lo = mid
+    default_logit = (lo + hi) / 2 + risk_score
     p_default_true = 1 / (1 + np.exp(-default_logit))
     y_default = (rng.random(len(df)) < p_default_true).astype(int)
 
@@ -138,12 +149,12 @@ def main() -> None:
     lgd = np.clip(0.72 - (df["Ort_Teminat_Orani"] - 0.8) * 0.32, 0.15, 0.75)
 
     risk_segmenti = np.where(
-        oof_pd >= 0.45,
+        oof_pd >= 0.15,
         "Kritik Risk (Aksiyon Gerekli)",
         np.where(
-            oof_pd >= 0.22,
+            oof_pd >= 0.07,
             "Yüksek Risk",
-            np.where(oof_pd >= 0.10, "Orta Risk", "Düşük Risk (Güvenli)"),
+            np.where(oof_pd >= 0.03, "Orta Risk", "Düşük Risk (Güvenli)"),
         ),
     )
 
@@ -177,6 +188,8 @@ def main() -> None:
     out_df.to_csv(out_path, sep=";", decimal=",", index=False, encoding="utf-8-sig")
 
     print(f"[LightGBM 5-Fold CV] Credit Default (PD) ROC-AUC : {pd_auc:.4f} | Brier: {pd_brier:.4f}")
+    print(f"[Kalibrasyon] Gerçekleşen temerrüt oranı: {y_default.mean():.2%} | Ortalama tahmini PD: {oof_pd.mean():.2%}")
+    print(f"[Segmentler] {pd.Series(risk_segmenti).value_counts().to_dict()}")
     print(f"[LightGBM 5-Fold CV] Client Churn ROC-AUC        : {ch_auc:.4f}")
     print(f"[OK] ML Skor Tablosu Kaydedildi -> {out_path} ({len(out_df)} musteri)")
 

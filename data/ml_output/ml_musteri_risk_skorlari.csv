@@ -1,1201 +1,1201 @@
 ﻿Musteri_ID;Temerrut_Olasiligi_PD;Temerrut_Kayip_Orani_LGD;Churn_Olasiligi;ML_Risk_Segmenti;Baskin_Risk_Faktoru
-MST-10001;0,3789;0,7051;0,1053;Yüksek Risk;Düşük Teminat Karşılama
-MST-10002;0,0836;0,5896;0,0326;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10003;0,5776;0,5675;0,0979;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10004;0,0447;0,6187;0,4076;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10005;0,1097;0,6158;0,022;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10006;0,7488;0,6024;0,0524;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10007;0,1688;0,5824;0,367;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10008;0,2451;0,5643;0,1714;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10009;0,4781;0,744;0,1823;Kritik Risk (Aksiyon Gerekli);Düşük Teminat Karşılama
-MST-10010;0,1534;0,6144;0,0276;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10011;0,3692;0,6784;0,1153;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10012;0,4278;0,5424;0,0378;Yüksek Risk;Dengeli Finansal Profil
-MST-10013;0,1436;0,6328;0,0584;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10014;0,1981;0,6267;0,0638;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10015;0,5724;0,5235;0,1132;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10016;0,2748;0,6432;0,051;Yüksek Risk;Dengeli Finansal Profil
-MST-10017;0,8041;0,572;0,1863;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10018;0,0198;0,6048;0,3478;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10019;0,9284;0,5882;0,3034;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10020;0,1432;0,5784;0,2265;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10021;0,3148;0,6688;0,0175;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10022;0,2306;0,5331;0,0876;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10023;0,0238;0,5632;0,0398;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10024;0,2188;0,5536;0,5914;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10025;0,7301;0,592;0,1389;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10026;0,117;0,6944;0,1497;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10027;0,0479;0,6496;0,0405;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10028;0,5574;0,6112;0,0813;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10029;0,0279;0,664;0,2033;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10030;0,3386;0,6256;0,1181;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10031;0,5604;0,6024;0,1308;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10032;0,4918;0,5328;0,6128;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10033;0,0087;0,6432;0,0446;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10034;0,3116;0,6672;0,0815;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10035;0,521;0,696;0,2032;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10036;0,0911;0,6448;0,0253;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10037;0,2896;0,7168;0,1056;Yüksek Risk;Düşük Teminat Karşılama
-MST-10038;0,0501;0,6005;0,1871;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10039;0,1091;0,632;0,2377;Orta Risk;Dengeli Finansal Profil
-MST-10040;0,7872;0,5741;0,1962;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10041;0,037;0,588;0,1235;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10042;0,8996;0,5403;0,4865;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10043;0,5784;0,5888;0,3546;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10044;0,0265;0,4384;0,0142;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10045;0,3496;0,5736;0,0295;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10046;0,5775;0,6272;0,1443;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10047;0,3544;0,6288;0,3413;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10048;0,0227;0,6592;0,0168;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10049;0,4794;0,6342;0,1078;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10050;0,0507;0,6016;0,5321;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10051;0,2256;0,6357;0,1622;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10052;0,8075;0,6277;0,1479;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10053;0,1144;0,5952;0,3525;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10054;0,1262;0,5632;0,1768;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10055;0,0375;0,6288;0,2975;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10056;0,0878;0,58;0,2714;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10057;0,8973;0,592;0,1586;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10058;0,4022;0,6128;0,4829;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10059;0,3531;0,6797;0,0097;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10060;0,6112;0,6331;0,2259;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10061;0,2414;0,5781;0,074;Yüksek Risk;Dengeli Finansal Profil
-MST-10062;0,1848;0,6347;0,0693;Orta Risk;Dengeli Finansal Profil
-MST-10063;0,9207;0,549;0,6542;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10064;0,3542;0,5414;0,0293;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10065;0,4404;0,6536;0,5616;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10066;0,2388;0,6064;0,0309;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10067;0,0634;0,5909;0,0769;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10068;0,437;0,6816;0,4247;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10069;0,0982;0,68;0,0805;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10070;0,242;0,512;0,4898;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10071;0,2796;0,5632;0,4787;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10072;0,3658;0,5912;0,0961;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10073;0,2804;0,6483;0,2272;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10074;0,1171;0,5904;0,1999;Orta Risk;Dengeli Finansal Profil
-MST-10075;0,9209;0,6235;0,2143;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10076;0,4483;0,6936;0,1044;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10077;0,0406;0,656;0,0225;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10078;0,1564;0,7296;0,0788;Orta Risk;Düşük Teminat Karşılama
-MST-10079;0,7944;0,5632;0,4788;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10080;0,0165;0,6456;0,0559;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10081;0,2535;0,6912;0,0095;Yüksek Risk;Düşük Teminat Karşılama
-MST-10082;0,0987;0,6288;0,0474;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10083;0,1915;0,6168;0,3317;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10084;0,8116;0,6331;0,3308;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10085;0,3608;0,6325;0,2249;Yüksek Risk;Dengeli Finansal Profil
-MST-10086;0,0152;0,5888;0,028;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10087;0,1681;0,6;0,0442;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10088;0,0187;0,75;0,4897;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10089;0,4733;0,66;0,6228;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10090;0,8365;0,592;0,4179;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10091;0,0689;0,5525;0,0441;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10092;0,0849;0,64;0,0236;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10093;0,7644;0,5888;0,0688;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10094;0,9035;0,5984;0,1019;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10095;0,9146;0,6249;0,2275;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10096;0,0597;0,5584;0,0211;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10097;0,7532;0,7093;0,2327;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10098;0,9212;0,6086;0,1037;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10099;0,1891;0,5899;0,3771;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10100;0,0534;0,528;0,0668;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10101;0,0137;0,6005;0,0983;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10102;0,4039;0,7216;0,018;Yüksek Risk;Düşük Teminat Karşılama
-MST-10103;0,3509;0,5856;0,5448;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10104;0,0143;0,5696;0,124;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10105;0,0323;0,5648;0,1571;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10106;0,1215;0,552;0,0901;Orta Risk;Dengeli Finansal Profil
-MST-10107;0,1584;0,6379;0,1953;Orta Risk;Dengeli Finansal Profil
-MST-10108;0,1963;0,6027;0,0499;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10109;0,0261;0,528;0,5339;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10110;0,1801;0,5792;0,3079;Orta Risk;Dengeli Finansal Profil
-MST-10111;0,1992;0,5291;0,0528;Orta Risk;Dengeli Finansal Profil
-MST-10112;0,0235;0,6624;0,7;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10113;0,0508;0,6584;0,0267;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10114;0,3948;0,6714;0,0169;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10115;0,0389;0,6293;0,0285;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10116;0,4831;0,6611;0,3647;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10117;0,0198;0,5344;0,0207;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10118;0,0464;0,692;0,0713;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10119;0,0075;0,5504;0,2639;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10120;0,1866;0,5088;0,2032;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10121;0,3717;0,5568;0,0258;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10122;0,1977;0,5894;0,0784;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10123;0,4691;0,6007;0,1521;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10124;0,0554;0,5594;0,0354;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10125;0,9059;0,6148;0,0257;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10126;0,0671;0,6672;0,021;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10127;0,0639;0,6304;0,46;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10128;0,0339;0,75;0,1833;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10129;0,9439;0,6491;0,4276;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10130;0,1348;0,6469;0,008;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10131;0,0228;0,656;0,4461;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10132;0,1411;0,5472;0,5272;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10133;0,0889;0,5088;0,0353;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10134;0,3165;0,6042;0,095;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10135;0,4758;0,5216;0,2349;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10136;0,096;0,6528;0,0198;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10137;0,2888;0,5517;0,1505;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10138;0,5523;0,6464;0,4956;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10139;0,7257;0,5536;0,1574;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10140;0,4714;0,6536;0,2142;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10141;0,6181;0,6224;0,5949;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10142;0,646;0,5632;0,767;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10143;0,1694;0,6042;0,225;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10144;0,7196;0,6045;0,5013;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10145;0,5183;0,5819;0,1359;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10146;0,0581;0,5904;0,1071;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
-MST-10147;0,094;0,6101;0,3005;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10148;0,421;0,7072;0,0607;Yüksek Risk;Düşük Teminat Karşılama
-MST-10149;0,511;0,6085;0,0088;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10150;0,9182;0,5808;0,1719;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10151;0,7577;0,6869;0,1311;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10152;0,1046;0,6384;0,0782;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10153;0,75;0,6848;0,4886;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10154;0,088;0,6344;0,024;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10155;0,2045;0,6573;0,0219;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10156;0,1882;0,6016;0,0416;Orta Risk;Dengeli Finansal Profil
-MST-10157;0,1067;0,5941;0,0442;Orta Risk;Dengeli Finansal Profil
-MST-10158;0,01;0,5008;0,067;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10159;0,885;0,6496;0,3895;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10160;0,0581;0,72;0,0555;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10161;0,7353;0,6008;0,5467;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10162;0,8312;0,6363;0,0632;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10163;0,2907;0,6464;0,0581;Yüksek Risk;Dengeli Finansal Profil
-MST-10164;0,2862;0,6544;0,0326;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10165;0,0588;0,5781;0,0776;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10166;0,3194;0,6032;0,0561;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10167;0,5348;0,616;0,0304;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10168;0,9106;0,6288;0,1083;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10169;0,1171;0,5894;0,0239;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10170;0,038;0,5707;0,0081;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10171;0,1716;0,6296;0,0249;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10172;0,1571;0,5808;0,502;Orta Risk;Dengeli Finansal Profil
-MST-10173;0,0497;0,6864;0,1163;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10174;0,5214;0,7061;0,3121;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10175;0,5371;0,6293;0,1719;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10176;0,8147;0,6592;0,3039;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10177;0,0415;0,5741;0,0515;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10178;0,7306;0,5908;0,1367;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10179;0,0621;0,7008;0,0294;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10180;0,3588;0,4872;0,0539;Yüksek Risk;Dengeli Finansal Profil
-MST-10181;0,3805;0,5568;0,0846;Yüksek Risk;Dengeli Finansal Profil
-MST-10182;0,0313;0,7179;0,0077;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10183;0,6796;0,6426;0,1277;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10184;0,8237;0,6456;0,4418;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10185;0,3192;0,5911;0,525;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10186;0,1545;0,6613;0,217;Orta Risk;Dengeli Finansal Profil
-MST-10187;0,3359;0,5952;0,5324;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10188;0,6591;0,5557;0,6844;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10189;0,4559;0,58;0,5533;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10190;0,0737;0,6579;0,0526;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10191;0,3139;0,66;0,0685;Yüksek Risk;Dengeli Finansal Profil
-MST-10192;0,0465;0,672;0,1032;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10193;0,6966;0,635;0,0805;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10194;0,2576;0,7056;0,26;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10195;0,0144;0,64;0,0205;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10196;0,2407;0,604;0,6549;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10197;0,3222;0,6291;0,3041;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10198;0,0895;0,5734;0,4348;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10199;0,8979;0,6016;0,2181;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10200;0,326;0,6936;0,3442;Yüksek Risk;Düşük Teminat Karşılama
-MST-10201;0,0735;0,6485;0,1864;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10202;0,192;0,6112;0,615;Orta Risk;Dengeli Finansal Profil
-MST-10203;0,2296;0,608;0,2771;Yüksek Risk;Dengeli Finansal Profil
-MST-10204;0,024;0,6381;0,1751;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10205;0,3965;0,5856;0,1615;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10206;0,4696;0,6752;0,1373;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10207;0,2734;0,6299;0,0566;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10208;0,151;0,6029;0,4231;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10209;0,205;0,6144;0,7263;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10210;0,2169;0,5254;0,2436;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10211;0,7308;0,6899;0,091;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10212;0,3566;0,6645;0,0375;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10213;0,088;0,6187;0,07;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10214;0,2432;0,6336;0,0406;Yüksek Risk;Dengeli Finansal Profil
-MST-10215;0,3187;0,6547;0,1034;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10216;0,0303;0,6341;0,2341;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10217;0,2805;0,544;0,1626;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10218;0,4626;0,5765;0,092;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10219;0,8569;0,6128;0,653;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10220;0,2579;0,5376;0,2441;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10221;0,803;0,584;0,3809;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10222;0,3029;0,6427;0,6565;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10223;0,1319;0,6872;0,027;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10224;0,0718;0,672;0,1953;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10225;0,0306;0,688;0,0297;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10226;0,9535;0,6379;0,6561;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10227;0,0448;0,5958;0,0949;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10228;0,7842;0,6029;0,0291;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10229;0,0641;0,6445;0,2633;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10230;0,0514;0,692;0,0377;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10231;0,05;0,5712;0,087;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10232;0,605;0,6317;0,757;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10233;0,2066;0,6253;0,3565;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10234;0,4346;0,75;0,2286;Yüksek Risk;Düşük Teminat Karşılama
-MST-10235;0,3645;0,5678;0,0157;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10236;0,147;0,544;0,1327;Orta Risk;Dengeli Finansal Profil
-MST-10237;0,7273;0,6272;0,0387;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10238;0,0773;0,5995;0,0525;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10239;0,4023;0,668;0,063;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10240;0,8755;0,5872;0,387;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10241;0,3245;0,596;0,07;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10242;0,0718;0,5984;0,0586;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10243;0,9697;0,586;0,1058;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10244;0,9098;0,6502;0,1951;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10245;0,1556;0,5797;0,0429;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10246;0,139;0,5504;0,0636;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10247;0,6813;0,5847;0,2194;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10248;0,1412;0,5728;0,1082;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10249;0,2069;0,5808;0,1097;Orta Risk;Dengeli Finansal Profil
-MST-10250;0,7208;0,6592;0,1618;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10251;0,1078;0,75;0,2983;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10252;0,8383;0,6459;0,3072;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10253;0,1128;0,6901;0,076;Orta Risk;Düşük Teminat Karşılama
-MST-10254;0,3114;0,6784;0,1355;Yüksek Risk;Dengeli Finansal Profil
-MST-10255;0,687;0,6987;0,242;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10256;0,0366;0,6581;0,0763;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10257;0,1114;0,592;0,1479;Orta Risk;Dengeli Finansal Profil
-MST-10258;0,3377;0,6387;0,0191;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10259;0,9011;0,5568;0,1572;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10260;0,3532;0,6328;0,131;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10261;0,8499;0,5472;0,5634;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10262;0,6265;0,6021;0,0173;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10263;0,298;0,5715;0,0346;Yüksek Risk;Dengeli Finansal Profil
-MST-10264;0,076;0,5216;0,1675;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10265;0,8537;0,6832;0,0154;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10266;0,4152;0,6092;0,0776;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10267;0,9585;0,6807;0,3038;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10268;0,6506;0,5924;0,3928;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10269;0,5099;0,6067;0,5295;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10270;0,0306;0,6362;0,024;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10271;0,0667;0,656;0,065;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10272;0,9568;0,632;0,3778;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10273;0,6526;0,6176;0,0572;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10274;0,2496;0,6352;0,0695;Yüksek Risk;Dengeli Finansal Profil
-MST-10275;0,3957;0,5733;0,1918;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10276;0,5627;0,544;0,0531;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10277;0,045;0,5623;0,005;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10278;0,3656;0,5952;0,0202;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10279;0,1496;0,6496;0,0557;Orta Risk;Dengeli Finansal Profil
-MST-10280;0,7565;0,6336;0,0384;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10281;0,1538;0,6048;0,294;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10282;0,1482;0,4949;0,1542;Orta Risk;Dengeli Finansal Profil
-MST-10283;0,7257;0,5669;0,2287;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10284;0,4206;0,5975;0,0842;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10285;0,9186;0,6406;0,6063;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10286;0,0151;0,6624;0,2026;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10287;0,3474;0,6168;0,2266;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10288;0,0255;0,6128;0,0295;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10289;0,8981;0,615;0,2789;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10290;0,8256;0,672;0,2127;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10291;0,9294;0,5783;0,1201;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10292;0,1785;0,5621;0,2845;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10293;0,0572;0,5744;0,2386;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10294;0,3147;0,6317;0,4342;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10295;0,4946;0,7456;0,1451;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10296;0,5304;0,6384;0,5296;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10297;0,332;0,5504;0,0846;Yüksek Risk;Dengeli Finansal Profil
-MST-10298;0,1883;0,6571;0,0756;Orta Risk;Dengeli Finansal Profil
-MST-10299;0,3659;0,5992;0,0361;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10300;0,0147;0,5301;0,0489;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10301;0,5605;0,6107;0,2366;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10302;0,0103;0,5976;0,1518;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10303;0,7487;0,6389;0,2754;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10304;0,2329;0,7312;0,0992;Yüksek Risk;Düşük Teminat Karşılama
-MST-10305;0,2661;0,5867;0,0905;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10306;0,9319;0,6544;0,1873;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10307;0,0144;0,6032;0,0324;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10308;0,2731;0,519;0,0811;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10309;0,2139;0,6416;0,0357;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10310;0,9111;0,6386;0,0536;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10311;0,6701;0,6069;0,1533;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10312;0,2589;0,6101;0,1225;Yüksek Risk;Dengeli Finansal Profil
-MST-10313;0,036;0,6176;0,3032;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10314;0,157;0,6539;0,0834;Orta Risk;Dengeli Finansal Profil
-MST-10315;0,134;0,6368;0,1977;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10316;0,0531;0,5376;0,0266;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10317;0,0563;0,656;0,0267;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10318;0,0482;0,6155;0,3712;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10319;0,9542;0,635;0,1956;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10320;0,5798;0,56;0,7593;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10321;0,8162;0,6093;0,0142;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10322;0,3509;0,6368;0,0181;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10323;0,2088;0,56;0,2091;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10324;0,6862;0,5677;0,2114;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10325;0,2313;0,6816;0,0188;Yüksek Risk;Dengeli Finansal Profil
-MST-10326;0,8605;0,5965;0,0821;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10327;0,0864;0,5952;0,1356;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10328;0,805;0,648;0,1383;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10329;0,4701;0,6443;0,194;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10330;0,0588;0,6048;0,0212;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10331;0,0108;0,5259;0,1022;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10332;0,2835;0,5431;0,5145;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10333;0,3204;0,5968;0,0189;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10334;0,0298;0,624;0,0667;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10335;0,5073;0,6451;0,0926;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10336;0,1599;0,5856;0,1741;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10337;0,1718;0,576;0,2095;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10338;0,7196;0,624;0,6533;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10339;0,0971;0,5936;0,2473;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10340;0,2659;0,5744;0,0257;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10341;0,1766;0,5461;0,1721;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10342;0,7354;0,5616;0,0629;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10343;0,0655;0,6104;0,5254;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10344;0,1183;0,656;0,0095;Orta Risk;Dengeli Finansal Profil
-MST-10345;0,1385;0,6181;0,2086;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10346;0,7685;0,68;0,2405;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10347;0,5076;0,6341;0,193;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10348;0,2793;0,564;0,5522;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10349;0,3711;0,5365;0,0604;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10350;0,3802;0,6048;0,008;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10351;0,1156;0,64;0,3605;Orta Risk;Dengeli Finansal Profil
-MST-10352;0,0642;0,6088;0,0911;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10353;0,3992;0,6139;0,8476;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10354;0,2701;0,5952;0,2484;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10355;0,4303;0,6619;0,0835;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10356;0,5274;0,6022;0,2499;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10357;0,0175;0,656;0,0491;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10358;0,4305;0,6795;0,0271;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10359;0,0175;0,5536;0,2078;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10360;0,1707;0,5808;0,3356;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10361;0,182;0,5975;0,0323;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10362;0,5708;0,6096;0,1985;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10363;0,3464;0,5792;0,1701;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10364;0,1128;0,6464;0,2753;Orta Risk;Dengeli Finansal Profil
-MST-10365;0,0101;0,472;0,1692;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10366;0,8523;0,5843;0,0396;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10367;0,0434;0,5088;0,0483;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10368;0,3536;0,6312;0,1264;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10369;0,0669;0,7264;0,0391;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10370;0,062;0,6421;0,2524;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10371;0,4574;0,5424;0,505;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10372;0,1549;0,6016;0,3146;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10373;0,0326;0,552;0,0516;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10374;0,1057;0,5845;0,0214;Orta Risk;Dengeli Finansal Profil
-MST-10375;0,1247;0,6234;0,145;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10376;0,5734;0,5888;0,0421;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10377;0,6408;0,681;0,0997;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10378;0,0502;0,6176;0,0638;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10379;0,2165;0,6325;0,0187;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10380;0,0241;0,6336;0,3336;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10381;0,0554;0,624;0,5665;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10382;0,1309;0,6064;0,6078;Orta Risk;Dengeli Finansal Profil
-MST-10383;0,0201;0,6088;0,0164;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10384;0,6005;0,5792;0,1116;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10385;0,2343;0,6379;0,0133;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10386;0,0606;0,5632;0,5196;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10387;0,0428;0,6136;0,0302;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10388;0,4523;0,583;0,2803;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10389;0,5881;0,5914;0,5663;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10390;0,3111;0,5688;0,0813;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10391;0,4798;0,5435;0,044;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10392;0,869;0,5499;0,171;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10393;0,3235;0,6053;0,3039;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10394;0,6098;0,5722;0,0955;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10395;0,1608;0,556;0,0837;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10396;0,3381;0,5997;0,3971;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10397;0,3239;0,6464;0,092;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10398;0,0588;0,5739;0,0244;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10399;0,9085;0,6598;0,0384;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10400;0,2534;0,6197;0,12;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10401;0,2658;0,4944;0,6086;Yüksek Risk;Dengeli Finansal Profil
-MST-10402;0,0254;0,6112;0,03;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10403;0,0514;0,5152;0,0393;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10404;0,7285;0,5365;0,1391;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10405;0,2602;0,6445;0,168;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10406;0,0207;0,5824;0,0388;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10407;0,4618;0,6342;0,355;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10408;0,7423;0,6208;0,1166;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10409;0,398;0,6597;0,0186;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10410;0,7849;0,5732;0,0304;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10411;0,0548;0,5504;0,2102;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10412;0,4777;0,6448;0,4462;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10413;0,499;0,6618;0,0323;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10414;0,1406;0,6048;0,0514;Orta Risk;Dengeli Finansal Profil
-MST-10415;0,4014;0,5557;0,0294;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10416;0,5094;0,6304;0,6087;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10417;0,7375;0,6488;0,3701;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10418;0,1373;0,5664;0,1274;Orta Risk;Dengeli Finansal Profil
-MST-10419;0,178;0,5184;0,2545;Orta Risk;Dengeli Finansal Profil
-MST-10420;0,2887;0,5976;0,0572;Yüksek Risk;Dengeli Finansal Profil
-MST-10421;0,0844;0,6259;0,0445;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10422;0,586;0,5874;0,0877;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10423;0,4481;0,632;0,4193;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10424;0,5706;0,6345;0,3585;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10425;0,48;0,5594;0,0621;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10426;0,0519;0,6432;0,644;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10427;0,0173;0,5472;0,5743;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10428;0,1997;0,5744;0,1211;Orta Risk;Dengeli Finansal Profil
-MST-10429;0,03;0,656;0,0114;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10430;0,9015;0,608;0,3749;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10431;0,0416;0,6;0,2989;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10432;0,411;0,596;0,4579;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10433;0,3201;0,5099;0,2552;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10434;0,2503;0,5824;0,0772;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10435;0,7844;0,6016;0,5978;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10436;0,108;0,5867;0,0105;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10437;0,1406;0,6368;0,1367;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10438;0,57;0,6136;0,16;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10439;0,5593;0,6272;0,1648;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10440;0,9321;0,5856;0,1176;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10441;0,4795;0,6661;0,0114;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10442;0,2693;0,7376;0,0812;Yüksek Risk;Düşük Teminat Karşılama
-MST-10443;0,6405;0,72;0,576;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10444;0,0481;0,6005;0,0853;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10445;0,1401;0,5579;0,2825;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10446;0,6738;0,5835;0,0276;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10447;0,0663;0,5675;0,0547;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10448;0,0651;0,6944;0,0536;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
-MST-10449;0,2757;0,6592;0,0981;Yüksek Risk;Dengeli Finansal Profil
-MST-10450;0,0922;0,5744;0,0177;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10451;0,0102;0,672;0,0437;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10452;0,04;0,7221;0,0183;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10453;0,8071;0,6131;0,4873;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10454;0,0404;0,5685;0,0363;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10455;0,0125;0,6336;0,2707;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10456;0,4563;0,6086;0,6008;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10457;0,2161;0,5997;0,0411;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10458;0,9354;0,6395;0,2673;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10459;0,1327;0,6069;0,1047;Orta Risk;Dengeli Finansal Profil
-MST-10460;0,2335;0,5587;0,0353;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10461;0,0479;0,584;0,3871;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10462;0,168;0,6091;0,0925;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10463;0,9081;0,72;0,8186;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10464;0,144;0,5488;0,0308;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10465;0,1611;0,6944;0,1715;Orta Risk;Düşük Teminat Karşılama
-MST-10466;0,0846;0,576;0,2366;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10467;0,4644;0,5669;0,0429;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10468;0,0206;0,6;0,0254;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10469;0,3586;0,6192;0,0525;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10470;0,4899;0,6248;0,0212;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10471;0,0379;0,6464;0,0092;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10472;0,1357;0,5899;0,1515;Orta Risk;Dengeli Finansal Profil
-MST-10473;0,4314;0,5376;0,0579;Yüksek Risk;Dengeli Finansal Profil
-MST-10474;0,8254;0,6112;0,1023;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10475;0,2809;0,649;0,181;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10476;0,1076;0,552;0,0461;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10477;0,3648;0,5952;0,1038;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10478;0,1471;0,5611;0,2285;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10479;0,0588;0,6368;0,4281;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10480;0,0467;0,5696;0,1438;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10481;0,8565;0,6185;0,1151;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10482;0,0161;0,656;0,0254;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10483;0,4274;0,6272;0,0166;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10484;0,0428;0,524;0,0408;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10485;0,9501;0,5936;0,1678;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10486;0,4135;0,6064;0,0961;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10487;0,077;0,5594;0,0353;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10488;0,0391;0,6136;0,0988;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10489;0,0909;0,5504;0,1913;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10490;0,297;0,592;0,0608;Yüksek Risk;Dengeli Finansal Profil
-MST-10491;0,1183;0,6656;0,1397;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10492;0,1994;0,6056;0,0352;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10493;0,136;0,656;0,0125;Orta Risk;Dengeli Finansal Profil
-MST-10494;0,1921;0,6253;0,1334;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10495;0,0517;0,576;0,0492;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10496;0,2487;0,5754;0,022;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10497;0,137;0,5365;0,1172;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10498;0,6879;0,6376;0,7607;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10499;0,2824;0,6464;0,145;Yüksek Risk;Dengeli Finansal Profil
-MST-10500;0,2448;0,6483;0,0723;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10501;0,6079;0,5813;0,0542;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10502;0,6391;0,665;0,093;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10503;0,8039;0,6451;0,5575;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10504;0,1116;0,5792;0,1561;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10505;0,8053;0,7349;0,5108;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10506;0,0691;0,6464;0,1205;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10507;0,3493;0,6496;0,0508;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10508;0,0285;0,5632;0,0159;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10509;0,303;0,5888;0,1997;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10510;0,9246;0,6517;0,1118;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10511;0,8673;0,6194;0,0877;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10512;0,0198;0,5888;0,1729;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10513;0,8879;0,5376;0,815;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10514;0,6868;0,5478;0,3084;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10515;0,0377;0,6158;0,0094;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10516;0,52;0,6477;0,2;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10517;0,8266;0,704;0,2727;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10518;0,3823;0,6091;0,0885;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10519;0,4176;0,551;0,1754;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10520;0,0191;0,5456;0,1276;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10521;0,0072;0,6432;0,6151;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10522;0,0775;0,6352;0,0456;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10523;0,121;0,5984;0,0295;Orta Risk;Dengeli Finansal Profil
-MST-10524;0,2234;0,5901;0,0117;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10525;0,4085;0,6219;0,311;Yüksek Risk;Dengeli Finansal Profil
-MST-10526;0,7731;0,6208;0,0522;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10527;0,5426;0,5504;0,0833;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10528;0,9284;0,5312;0,1172;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10529;0,3447;0,5792;0,1964;Yüksek Risk;Dengeli Finansal Profil
-MST-10530;0,8559;0,6331;0,7686;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10531;0,1034;0,6187;0,2223;Orta Risk;Dengeli Finansal Profil
-MST-10532;0,5267;0,5077;0,4084;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10533;0,8968;0,6163;0,3162;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10534;0,5131;0,668;0,2214;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10535;0,7932;0,5882;0,3247;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10536;0,5573;0,6328;0,8003;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10537;0,019;0,6688;0,1538;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10538;0,2311;0,5464;0,2351;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10539;0,1236;0,6778;0,0681;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10540;0,3986;0,4848;0,102;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10541;0,3282;0,6448;0,0234;Yüksek Risk;Dengeli Finansal Profil
-MST-10542;0,5972;0,6688;0,0975;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10543;0,3484;0,6355;0,1012;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10544;0,5368;0,5368;0,1797;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10545;0,0519;0,6576;0,0452;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10546;0,9056;0,6;0,0721;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10547;0,8533;0,5504;0,1732;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10548;0,0639;0,6475;0,0275;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10549;0,1163;0,5776;0,0454;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10550;0,6744;0,7072;0,8146;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10551;0,2064;0,644;0,2168;Orta Risk;Dengeli Finansal Profil
-MST-10552;0,2583;0,592;0,6606;Yüksek Risk;Dengeli Finansal Profil
-MST-10553;0,4084;0,5744;0,0637;Yüksek Risk;Dengeli Finansal Profil
-MST-10554;0,1856;0,7413;0,5278;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10555;0,3229;0,548;0,1124;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10556;0,7987;0,6103;0,2385;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10557;0,8541;0,6344;0,3517;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10558;0,481;0,6144;0,0392;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10559;0,0976;0,5648;0,2355;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10560;0,5218;0,6648;0,3815;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10561;0,0101;0,6528;0,1916;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10562;0,119;0,6149;0,3912;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10563;0,1064;0,5728;0,0662;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10564;0,0432;0,5792;0,0105;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10565;0,0118;0,5195;0,0209;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10566;0,3159;0,552;0,1299;Yüksek Risk;Dengeli Finansal Profil
-MST-10567;0,8988;0,5997;0,6662;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10568;0,2467;0,5784;0,0407;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10569;0,4289;0,6003;0,0695;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10570;0,3304;0,5952;0,3933;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10571;0,046;0,592;0,1591;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10572;0,074;0,6213;0,0199;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10573;0,3198;0,6144;0,1108;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10574;0,1732;0,5536;0,0769;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10575;0,3459;0,5408;0,0259;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10576;0,3438;0,75;0,1999;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10577;0,0371;0,6501;0,0138;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10578;0,3395;0,6144;0,1766;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10579;0,8498;0,6037;0,149;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10580;0,4329;0,4736;0,2645;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10581;0,3402;0,5824;0,0856;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10582;0,409;0,5941;0,0751;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10583;0,2314;0,5984;0,1428;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10584;0,9657;0,5975;0,2225;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10585;0,8139;0,6581;0,0478;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10586;0,7415;0,5216;0,1589;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10587;0,149;0,75;0,0219;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10588;0,9094;0,6212;0,12;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10589;0,2533;0,648;0,022;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10590;0,1415;0,5328;0,0511;Orta Risk;Dengeli Finansal Profil
-MST-10591;0,3769;0,6139;0,1273;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10592;0,0685;0,6;0,2282;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10593;0,069;0,5648;0,0309;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10594;0,0929;0,6416;0,085;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10595;0,2569;0,5946;0,1013;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10596;0,3353;0,5976;0,0389;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10597;0,0354;0,5136;0,0524;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10598;0,2429;0,4864;0,3341;Yüksek Risk;Dengeli Finansal Profil
-MST-10599;0,7692;0,5371;0,3776;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10600;0,16;0,6379;0,0539;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10601;0,2013;0,5619;0,0243;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10602;0,1538;0,5555;0,1722;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10603;0,1634;0,644;0,1641;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10604;0,7642;0,5916;0,2366;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10605;0,5291;0,5696;0,0789;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10606;0,0792;0,5163;0,0294;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10607;0,1568;0,6432;0,1162;Orta Risk;Dengeli Finansal Profil
-MST-10608;0,8742;0,6216;0,076;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10609;0,1614;0,6187;0,0211;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10610;0,7197;0,5805;0,3235;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10611;0,4438;0,6667;0,0989;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10612;0,0117;0,5899;0,0749;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10613;0,0884;0,6672;0,024;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10614;0,5209;0,6099;0,1589;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10615;0,2808;0,6245;0,0311;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10616;0,3452;0,5669;0,3326;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10617;0,9408;0,6491;0,5685;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10618;0,4286;0,5728;0,0714;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10619;0,1727;0,4843;0,0292;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10620;0,9555;0,6393;0,6245;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10621;0,1524;0,6128;0,2968;Orta Risk;Dengeli Finansal Profil
-MST-10622;0,1357;0,6221;0,2773;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10623;0,9086;0,6011;0,188;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10624;0,8605;0,6184;0,0283;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10625;0,4166;0,608;0,0424;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10626;0,607;0,6317;0,2284;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10627;0,3765;0,6413;0,0483;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10628;0,8309;0,6103;0,3444;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10629;0,0264;0,6352;0,1461;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10630;0,9173;0,7104;0,2737;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10631;0,4338;0,5528;0,544;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10632;0,0546;0,6688;0,4706;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10633;0,6012;0,6485;0,3786;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10634;0,1381;0,553;0,0285;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10635;0,0173;0,6176;0,1199;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10636;0,1712;0,5536;0,0442;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10637;0,846;0,5736;0,7084;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10638;0,1785;0,5952;0,4687;Orta Risk;Dengeli Finansal Profil
-MST-10639;0,2698;0,6192;0,4129;Yüksek Risk;Dengeli Finansal Profil
-MST-10640;0,3433;0,5845;0,71;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10641;0,55;0,5893;0,0442;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10642;0,1228;0,5483;0,336;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10643;0,0606;0,5627;0,1548;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10644;0,3822;0,56;0,5811;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10645;0,5856;0,6256;0,0602;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10646;0,8614;0,6432;0,0295;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10647;0,0146;0,6384;0,3453;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10648;0,2717;0,5363;0,1917;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10649;0,1968;0,5968;0,7375;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10650;0,3275;0,448;0,2063;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10651;0,2184;0,5877;0,0306;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10652;0,0511;0,648;0,0689;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10653;0,2023;0,6298;0,1135;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10654;0,268;0,5608;0,083;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10655;0,8518;0,633;0,1097;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10656;0,1492;0,4576;0,1423;Orta Risk;Dengeli Finansal Profil
-MST-10657;0,2594;0,604;0,3601;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10658;0,0119;0,5232;0,237;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10659;0,0951;0,656;0,0298;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10660;0,0622;0,75;0,0236;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10661;0,0801;0,6373;0,0286;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10662;0,4131;0,5875;0,0194;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10663;0,856;0,567;0,5688;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10664;0,1662;0,6197;0,0351;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10665;0,9423;0,628;0,2353;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10666;0,1083;0,6099;0,0094;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10667;0,3016;0,5818;0,1595;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10668;0,6738;0,6298;0,289;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10669;0,5621;0,584;0,1932;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10670;0,1976;0,6512;0,3303;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10671;0,7465;0,5659;0,0241;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10672;0,0194;0,4576;0,0899;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10673;0,3887;0,5749;0,4593;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10674;0,8767;0,6089;0,3271;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10675;0,7709;0,6032;0,6161;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10676;0,2692;0,6323;0,5706;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10677;0,1217;0,6496;0,2174;Orta Risk;Dengeli Finansal Profil
-MST-10678;0,0378;0,7072;0,0276;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10679;0,8921;0,6569;0,6061;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10680;0,0994;0,5941;0,0823;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10681;0,6264;0,5856;0,1398;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10682;0,6707;0,6552;0,1609;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10683;0,2121;0,6261;0,1701;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10684;0,0678;0,6;0,3801;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10685;0,0291;0,496;0,0287;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10686;0,2563;0,6952;0,0799;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10687;0,8233;0,5845;0,7509;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10688;0,6723;0,592;0,1676;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10689;0,0586;0,5856;0,0645;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10690;0,3526;0,5773;0,0865;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10691;0,0384;0,672;0,0299;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10692;0,1823;0,64;0,2794;Orta Risk;Dengeli Finansal Profil
-MST-10693;0,2149;0,5626;0,2323;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10694;0,1274;0,5637;0,0125;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10695;0,2448;0,6656;0,241;Yüksek Risk;Dengeli Finansal Profil
-MST-10696;0,785;0,5926;0,3093;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10697;0,4362;0,6048;0,0281;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10698;0,1143;0,5768;0,0284;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10699;0,208;0,6336;0,2618;Orta Risk;Dengeli Finansal Profil
-MST-10700;0,0237;0,6368;0,0236;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10701;0,6393;0,6112;0,6208;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10702;0,9331;0,6677;0,0391;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10703;0,0488;0,6363;0,1598;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10704;0,2019;0,5776;0,6285;Orta Risk;Dengeli Finansal Profil
-MST-10705;0,6065;0,7392;0,3159;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10706;0,2647;0,5909;0,0202;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10707;0,0743;0,5024;0,2651;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10708;0,4069;0,5557;0,1978;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10709;0,8634;0,6067;0,1669;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10710;0,0759;0,6416;0,2264;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10711;0,729;0,6104;0,0518;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10712;0,9731;0,6547;0,6968;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10713;0,0274;0,6;0,0297;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10714;0,1096;0,576;0,1809;Orta Risk;Dengeli Finansal Profil
-MST-10715;0,0189;0,656;0,027;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10716;0,6285;0,5824;0,5798;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10717;0,33;0,5541;0,5494;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10718;0,3856;0,6096;0,6698;Yüksek Risk;Dengeli Finansal Profil
-MST-10719;0,031;0,5688;0,1616;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10720;0,2023;0,5939;0,2179;Orta Risk;Dengeli Finansal Profil
-MST-10721;0,0691;0,6496;0,4606;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10722;0,4135;0,6448;0,0322;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10723;0,2756;0,64;0,0578;Yüksek Risk;Dengeli Finansal Profil
-MST-10724;0,0718;0,5632;0,0579;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10725;0,1194;0,6048;0,0394;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10726;0,9527;0,6021;0,9059;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10727;0,428;0,4904;0,215;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10728;0,9311;0,6997;0,0325;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10729;0,8875;0,5696;0,0734;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10730;0,8575;0,6336;0,2374;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10731;0,8512;0,5477;0,6493;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10732;0,235;0,6752;0,2064;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10733;0,8916;0,6776;0,5362;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10734;0,7496;0,624;0,2675;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10735;0,099;0,5936;0,122;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10736;0,1958;0,6224;0,0225;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10737;0,4345;0,5925;0,088;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10738;0,8383;0,6165;0,4633;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10739;0,3497;0,656;0,1809;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10740;0,3009;0,5536;0,246;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10741;0,3176;0,5312;0,0598;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10742;0,0296;0,56;0,0834;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10743;0,3965;0,6368;0,0476;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10744;0,3225;0,6234;0,0673;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10745;0,3824;0,6581;0,2788;Yüksek Risk;Dengeli Finansal Profil
-MST-10746;0,031;0,4976;0,1282;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10747;0,8292;0,6005;0,212;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10748;0,1818;0,6792;0,3167;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10749;0,0485;0,62;0,2174;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10750;0,8516;0,6507;0,2278;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10751;0,4998;0,6272;0,4006;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10752;0,0149;0,5544;0,0369;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10753;0,7285;0,64;0,0756;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10754;0,2303;0,5435;0,6861;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10755;0,6354;0,6665;0,0249;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10756;0,4671;0,6635;0,0599;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-10757;0,5809;0,6464;0,7668;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10758;0,5432;0,6085;0,1186;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10759;0,1451;0,6336;0,045;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10760;0,0696;0,5216;0,0647;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10761;0,4314;0,5896;0,0242;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10762;0,7047;0,5943;0,3496;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10763;0,6077;0,555;0,2996;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10764;0,2872;0,6336;0,1097;Yüksek Risk;Dengeli Finansal Profil
-MST-10765;0,0583;0,6514;0,6751;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10766;0,4219;0,5296;0,3218;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10767;0,8935;0,6112;0,412;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10768;0,0388;0,5488;0,1411;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10769;0,8972;0,624;0,0221;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10770;0,7818;0,6123;0,0544;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10771;0,8845;0,6336;0,0427;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10772;0,5372;0,5896;0,7502;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10773;0,0913;0,5781;0,0227;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10774;0,3132;0,5778;0,0297;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10775;0,3372;0,5952;0,0187;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10776;0,7422;0,6368;0,9067;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10777;0,1355;0,5792;0,3706;Orta Risk;Dengeli Finansal Profil
-MST-10778;0,1615;0,5888;0,5664;Orta Risk;Dengeli Finansal Profil
-MST-10779;0,7749;0,5689;0,4842;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10780;0,4424;0,4832;0,4113;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10781;0,2282;0,6138;0,2417;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10782;0,2614;0,6229;0,5604;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10783;0,6094;0,6253;0,0165;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10784;0,0965;0,6103;0,0181;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10785;0,3886;0,6085;0,0287;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10786;0,0546;0,608;0,2372;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10787;0,0964;0,5536;0,1467;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10788;0,9429;0,5721;0,1467;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10789;0,5512;0,588;0,1555;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10790;0,2764;0,6112;0,2666;Yüksek Risk;Dengeli Finansal Profil
-MST-10791;0,2453;0,656;0,2556;Yüksek Risk;Dengeli Finansal Profil
-MST-10792;0,122;0,75;0,0898;Orta Risk;Düşük Teminat Karşılama
-MST-10793;0,077;0,5909;0,0101;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10794;0,0275;0,7072;0,1873;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10795;0,083;0,624;0,1317;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10796;0,2425;0,6624;0,2077;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10797;0,7755;0,5544;0,0998;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10798;0,2334;0,6528;0,2378;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10799;0,5981;0,6176;0,4363;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10800;0,0871;0,608;0,0377;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10801;0,0465;0,5893;0,2055;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10802;0,6311;0,5778;0,1135;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10803;0,0242;0,5984;0,258;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10804;0,8095;0,6138;0,0488;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10805;0,662;0,6112;0,1091;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10806;0,7044;0,6437;0,7326;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10807;0,3174;0,6101;0,2229;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10808;0,049;0,656;0,0146;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10809;0,6099;0,6165;0,0487;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10810;0,792;0,6725;0,1398;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10811;0,034;0,68;0,0304;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10812;0,3463;0,6955;0,013;Yüksek Risk;Düşük Teminat Karşılama
-MST-10813;0,5743;0,5456;0,3871;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10814;0,4559;0,594;0,0764;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10815;0,1182;0,75;0,2626;Orta Risk;Düşük Teminat Karşılama
-MST-10816;0,0619;0,5728;0,2428;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10817;0,8107;0,6112;0,1249;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10818;0,0685;0,5688;0,0323;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10819;0,486;0,6603;0,0164;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10820;0,8701;0,6605;0,0095;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10821;0,8825;0,6277;0,0995;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10822;0,0156;0,6256;0,5048;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10823;0,0111;0,496;0,0188;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10824;0,0484;0,5664;0,0588;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10825;0,0112;0,5744;0,0216;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10826;0,0262;0,648;0,09;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10827;0,0086;0,528;0,0286;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10828;0,5106;0,6837;0,4114;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10829;0,0196;0,512;0,0263;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10830;0,0645;0,5856;0,0905;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10831;0,876;0,631;0,1448;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10832;0,7664;0,5499;0,1273;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10833;0,2045;0,6688;0,0814;Orta Risk;Dengeli Finansal Profil
-MST-10834;0,6168;0,5728;0,1257;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10835;0,289;0,6016;0,0185;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10836;0,3454;0,5376;0,0438;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10837;0,1884;0,5688;0,0538;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10838;0,9274;0,5888;0,1344;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10839;0,6459;0,5576;0,0767;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10840;0,0837;0,4544;0,2367;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10841;0,8173;0,6875;0,1137;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10842;0,0683;0,5632;0,0489;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10843;0,1694;0,5925;0,0453;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10844;0,121;0,5568;0,0917;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10845;0,8071;0,56;0,1358;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10846;0,1233;0,608;0,0209;Orta Risk;Dengeli Finansal Profil
-MST-10847;0,0353;0,5397;0,3686;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10848;0,8725;0,5243;0,7551;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10849;0,3473;0,5296;0,802;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10850;0,5962;0,6464;0,5925;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10851;0,1212;0,6688;0,0561;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10852;0,1066;0,5504;0,0114;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10853;0,3059;0,6022;0,824;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10854;0,9622;0,6061;0,4963;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10855;0,0191;0,5968;0,1774;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10856;0,3129;0,75;0,1156;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10857;0,3197;0,5797;0,4893;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10858;0,1456;0,6533;0,2115;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10859;0,4395;0,624;0,1407;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10860;0,8401;0,6011;0,5913;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10861;0,6588;0,6711;0,1937;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10862;0,121;0,6176;0,1112;Orta Risk;Dengeli Finansal Profil
-MST-10863;0,4469;0,6029;0,1999;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10864;0,9379;0,6201;0,4298;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10865;0,2936;0,648;0,2352;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10866;0,1672;0,6437;0,0321;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10867;0,6423;0,6027;0,059;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10868;0,7741;0,5739;0,7717;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10869;0,0451;0,6229;0,0247;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10870;0,9632;0,5902;0,9134;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10871;0,1705;0,5872;0,09;Orta Risk;Dengeli Finansal Profil
-MST-10872;0,7716;0,5632;0,0474;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10873;0,1017;0,5952;0,1814;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10874;0,2962;0,5787;0,0933;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10875;0,0566;0,5976;0,4489;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10876;0,1159;0,6928;0,2552;Orta Risk;Düşük Teminat Karşılama
-MST-10877;0,2068;0,6272;0,1691;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10878;0,1704;0,656;0,0716;Orta Risk;Dengeli Finansal Profil
-MST-10879;0,919;0,5624;0,2283;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10880;0,0268;0,7072;0,0424;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10881;0,9058;0,5952;0,1804;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10882;0,0925;0,6496;0,335;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10883;0,14;0,6568;0,0388;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10884;0,2975;0,5995;0,0175;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10885;0,5111;0,6317;0,0916;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10886;0,0655;0,5624;0,3005;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10887;0,8954;0,6918;0,0676;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10888;0,2042;0,64;0,0287;Orta Risk;Dengeli Finansal Profil
-MST-10889;0,3005;0,5632;0,2138;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10890;0,2433;0,6288;0,3153;Yüksek Risk;Dengeli Finansal Profil
-MST-10891;0,1029;0,5621;0,2276;Orta Risk;Dengeli Finansal Profil
-MST-10892;0,0171;0,6544;0,1174;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10893;0,2186;0,48;0,1995;Orta Risk;Dengeli Finansal Profil
-MST-10894;0,0311;0,6;0,0129;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10895;0,0916;0,656;0,2281;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10896;0,7922;0,5888;0,0858;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10897;0,6977;0,535;0,0921;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10898;0,2893;0,5816;0,1642;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10899;0,6345;0,64;0,2056;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10900;0,3733;0,6953;0,017;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10901;0,1169;0,608;0,4017;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10902;0,8403;0,592;0,8009;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10903;0,8694;0,6272;0,1412;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10904;0,0846;0,6224;0,1236;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
-MST-10905;0,359;0,6091;0,1284;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10906;0,1039;0,5288;0,5724;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10907;0,0162;0,624;0,5519;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10908;0,7702;0,5739;0,114;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10909;0,9529;0,5909;0,1533;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10910;0,0743;0,6167;0,0267;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10911;0,0663;0,6688;0,0289;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10912;0,6731;0,6635;0,0611;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10913;0,688;0,7088;0,1778;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10914;0,611;0,6272;0,569;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10915;0,7856;0,5712;0,3128;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10916;0,0315;0,6016;0,073;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10917;0,9609;0,604;0,0393;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10918;0,0571;0,6251;0,0818;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10919;0,3618;0,6208;0,2739;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10920;0,9229;0,6632;0,1301;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10921;0,4143;0,5965;0,0628;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10922;0,9589;0,632;0,2412;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10923;0,506;0,6187;0,1209;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10924;0,4033;0,6064;0,0211;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10925;0,0877;0,6725;0,4454;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10926;0,8514;0,6195;0,0404;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10927;0,0431;0,5952;0,1147;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10928;0,368;0,6259;0,0127;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10929;0,072;0,6758;0,0226;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10930;0,8158;0,5838;0,0638;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10931;0,0589;0,5493;0,0905;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10932;0,8758;0,6118;0,2211;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10933;0,0934;0,5816;0,0355;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10934;0,261;0,5744;0,147;Yüksek Risk;Dengeli Finansal Profil
-MST-10935;0,3066;0,656;0,1443;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10936;0,9507;0,6251;0,7035;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10937;0,5028;0,6059;0,1187;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10938;0,3001;0,6133;0,103;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10939;0,3503;0,6272;0,1725;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-10940;0,7754;0,6008;0,0859;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10941;0,8985;0,5131;0,1775;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10942;0,0201;0,6272;0,0189;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10943;0,1574;0,5786;0,1728;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10944;0,6943;0,6347;0,1413;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10945;0,3475;0,608;0,076;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10946;0,1439;0,5755;0,1979;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10947;0,0509;0,5621;0,0301;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10948;0,3026;0,647;0,0426;Yüksek Risk;Dengeli Finansal Profil
-MST-10949;0,0489;0,7168;0,0513;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-10950;0,688;0,6752;0,1533;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10951;0,2443;0,6696;0,1817;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10952;0,1542;0,5936;0,1538;Orta Risk;Dengeli Finansal Profil
-MST-10953;0,116;0,592;0,2913;Orta Risk;Dengeli Finansal Profil
-MST-10954;0,2324;0,6229;0,4355;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10955;0,7112;0,6656;0,0441;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10956;0,4221;0,6309;0,039;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10957;0,9441;0,6426;0,7287;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10958;0,1035;0,5478;0,0164;Orta Risk;Dengeli Finansal Profil
-MST-10959;0,145;0,5632;0,1506;Orta Risk;Düşük Kredi Kayıt Notu
-MST-10960;0,4708;0,6158;0,064;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-10961;0,2527;0,6432;0,0458;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10962;0,0869;0,6042;0,3454;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10963;0,7197;0,5776;0,2461;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-10964;0,0705;0,6088;0,0507;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10965;0,2238;0,6165;0,2172;Yüksek Risk;Dengeli Finansal Profil
-MST-10966;0,0402;0,6133;0,0348;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10967;0,3836;0,6128;0,2375;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10968;0,2276;0,6272;0,8555;Yüksek Risk;Dengeli Finansal Profil
-MST-10969;0,0207;0,6256;0,0193;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10970;0,3737;0,7264;0,0986;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10971;0,1342;0,5893;0,0643;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10972;0,1109;0,5973;0,0774;Orta Risk;Dengeli Finansal Profil
-MST-10973;0,191;0,6768;0,0185;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-10974;0,1262;0,75;0,3941;Orta Risk;Düşük Teminat Karşılama
-MST-10975;0,0412;0,5936;0,0317;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10976;0,1957;0,6763;0,5718;Orta Risk;Dengeli Finansal Profil
-MST-10977;0,4058;0,5504;0,1947;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-10978;0,0649;0,6272;0,1073;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10979;0,4107;0,6075;0,0278;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10980;0,9229;0,6092;0,6096;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10981;0,1627;0,6088;0,0994;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10982;0,0087;0,5424;0,5059;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10983;0,8852;0,6022;0,1215;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10984;0,8962;0,5988;0,1527;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10985;0,7083;0,5888;0,0636;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10986;0,0746;0,6773;0,0551;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10987;0,2387;0,5939;0,4441;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10988;0,1038;0,5224;0,0408;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10989;0,7729;0,75;0,262;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10990;0,0503;0,5424;0,0649;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-10991;0,1925;0,5619;0,1044;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10992;0,2684;0,5952;0,2084;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-10993;0,0121;0,5557;0,426;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10994;0,0325;0,624;0,0551;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10995;0,8626;0,6616;0,0515;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10996;0,9001;0,6656;0,433;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-10997;0,5419;0,7072;0,0654;Kritik Risk (Aksiyon Gerekli);Düşük Teminat Karşılama
-MST-10998;0,0186;0,532;0,1657;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-10999;0,015;0,6256;0,0329;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11000;0,1995;0,4816;0,4728;Orta Risk;Dengeli Finansal Profil
-MST-11001;0,6452;0,5934;0,031;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11002;0,7065;0,5621;0,0518;Kritik Risk (Aksiyon Gerekli);Dengeli Finansal Profil
-MST-11003;0,474;0,6112;0,457;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11004;0,1784;0,6248;0,2654;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11005;0,2912;0,6784;0,0797;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11006;0,0543;0,7168;0,1895;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-11007;0,4473;0,6256;0,0381;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11008;0,3612;0,6368;0,0133;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11009;0,0434;0,656;0,02;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11010;0,0255;0,6645;0,0162;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11011;0,0496;0,6048;0,0368;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11012;0,2035;0,644;0,0171;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11013;0,1527;0,5696;0,359;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11014;0,1075;0,5912;0,0379;Orta Risk;Dengeli Finansal Profil
-MST-11015;0,5356;0,5384;0,2781;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11016;0,1675;0,6464;0,0245;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11017;0,0964;0,5973;0,4714;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11018;0,8821;0,6373;0,685;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11019;0,6795;0,6086;0,5912;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11020;0,7992;0,5555;0,1844;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11021;0,208;0,528;0,1486;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11022;0,0357;0,5835;0,0129;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11023;0,0258;0,5888;0,2609;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11024;0,1023;0,5792;0,0439;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-11025;0,0853;0,6976;0,0623;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-11026;0,262;0,4627;0,0964;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-11027;0,8564;0,6272;0,3675;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11028;0,0534;0,7008;0,1115;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-11029;0,9073;0,6517;0,5417;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11030;0,9488;0,6163;0,6757;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11031;0,2291;0,6421;0,7579;Yüksek Risk;Dengeli Finansal Profil
-MST-11032;0,724;0,6352;0,6919;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11033;0,2078;0,6528;0,0327;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11034;0,0147;0,5781;0,5458;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11035;0,4679;0,5544;0,1107;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11036;0,1161;0,6848;0,1055;Orta Risk;Dengeli Finansal Profil
-MST-11037;0,1535;0,648;0,4057;Orta Risk;Dengeli Finansal Profil
-MST-11038;0,8826;0,5792;0,2012;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11039;0,4578;0,5312;0,1574;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11040;0,0284;0,656;0,0771;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11041;0,6877;0,6192;0,3683;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11042;0,7487;0,622;0,0768;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11043;0,0339;0,5672;0,0744;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11044;0,6982;0,5771;0,5413;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11045;0,4593;0,6075;0,0648;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11046;0,8361;0,5936;0,0689;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11047;0,034;0,6805;0,0282;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11048;0,282;0,5888;0,3323;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11049;0,3394;0,5461;0,1031;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11050;0,0506;0,5744;0,0081;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11051;0,1244;0,5696;0,0203;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-11052;0,8525;0,6187;0,1592;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11053;0,3571;0,6101;0,1469;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11054;0,0685;0,624;0,0559;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11055;0,5995;0,6164;0,1485;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11056;0,9523;0,6181;0,5518;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11057;0,6316;0,6312;0,0686;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11058;0,851;0,5496;0,1343;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11059;0,0236;0,656;0,016;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11060;0,2975;0,6067;0,1611;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11061;0,5458;0,672;0,5427;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11062;0,8468;0,6222;0,2625;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11063;0,9595;0,6496;0,0608;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11064;0,9434;0,6378;0,3601;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11065;0,1304;0,6643;0,0659;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11066;0,0137;0,6352;0,009;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11067;0,086;0,5259;0,0508;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11068;0,2624;0,6528;0,037;Yüksek Risk;Dengeli Finansal Profil
-MST-11069;0,151;0,6544;0,2193;Orta Risk;Dengeli Finansal Profil
-MST-11070;0,5736;0,5464;0,2595;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11071;0,0183;0,6251;0,0537;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11072;0,16;0,6197;0,0222;Orta Risk;Dengeli Finansal Profil
-MST-11073;0,0416;0,6741;0,1087;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11074;0,0645;0,5824;0,1203;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11075;0,9462;0,5957;0,1628;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11076;0,6628;0,6075;0,2361;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11077;0,8842;0,5931;0,5174;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11078;0,5342;0,6;0,079;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11079;0,3906;0,6157;0,0309;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11080;0,1277;0,6512;0,6959;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-11081;0,1768;0,6496;0,023;Orta Risk;Düşük Kredi Kayıt Notu
-MST-11082;0,2404;0,6424;0,0241;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-11083;0,0852;0,5813;0,0354;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11084;0,292;0,5899;0,2122;Yüksek Risk;Dengeli Finansal Profil
-MST-11085;0,1372;0,66;0,212;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11086;0,447;0,6893;0,1113;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11087;0,0222;0,5552;0,4434;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11088;0,0207;0,6592;0,3586;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11089;0,0616;0,6443;0,1345;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11090;0,3013;0,5914;0,0475;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-11091;0,0539;0,5856;0,0391;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11092;0,0279;0,7136;0,1979;Düşük Risk (Güvenli);Düşük Teminat Karşılama
-MST-11093;0,0996;0,6272;0,0759;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11094;0,8642;0,5531;0,8152;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11095;0,2117;0,5952;0,2312;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11096;0,1715;0,528;0,1127;Orta Risk;Dengeli Finansal Profil
-MST-11097;0,2751;0,5734;0,071;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11098;0,1042;0,5776;0,1585;Orta Risk;Dengeli Finansal Profil
-MST-11099;0,5538;0,5152;0,7378;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-11100;0,2982;0,672;0,8652;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-11101;0,9465;0,6731;0,7092;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11102;0,1141;0,7136;0,0157;Orta Risk;Düşük Teminat Karşılama
-MST-11103;0,9716;0,6208;0,1868;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11104;0,5759;0,5936;0,1307;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11105;0,3233;0,6416;0,6351;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11106;0,8834;0,6016;0,0896;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11107;0,0527;0,6448;0,0269;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11108;0,276;0,5964;0,0321;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11109;0,3469;0,6184;0,2143;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11110;0,1429;0,628;0,3474;Orta Risk;Dengeli Finansal Profil
-MST-11111;0,1303;0,672;0,5458;Orta Risk;Dengeli Finansal Profil
-MST-11112;0,3343;0,5696;0,5739;Yüksek Risk;Dengeli Finansal Profil
-MST-11113;0,7891;0,5896;0,0905;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11114;0,0177;0,5387;0,0516;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11115;0,2419;0,6918;0,0137;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11116;0,2938;0,6267;0,0263;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11117;0,2208;0,6968;0,042;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-11118;0,959;0,6629;0,1665;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11119;0,0269;0,6288;0,2038;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11120;0,231;0,5816;0,0947;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11121;0,0774;0,5581;0,1058;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11122;0,1873;0,5486;0,0254;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11123;0,1462;0,5632;0,0978;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11124;0,8098;0,6408;0,278;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11125;0,3069;0,5709;0,0466;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11126;0,7065;0,5872;0,0808;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11127;0,0312;0,6336;0,3472;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11128;0,3859;0,576;0,4791;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-11129;0,2497;0,572;0,4275;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11130;0,0389;0,6517;0,0048;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11131;0,6975;0,5963;0,1726;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11132;0,2525;0,5848;0,1229;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11133;0,2963;0,7056;0,1546;Yüksek Risk;Düşük Teminat Karşılama
-MST-11134;0,1792;0,5664;0,0295;Orta Risk;Dengeli Finansal Profil
-MST-11135;0,2066;0,5776;0,0424;Orta Risk;Dengeli Finansal Profil
-MST-11136;0,5795;0,6816;0,107;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11137;0,0471;0,5973;0,0094;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11138;0,8441;0,6635;0,3321;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11139;0,3949;0,5605;0,0346;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11140;0,0551;0,6624;0,1966;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11141;0,0634;0,5792;0,0488;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11142;0,0867;0,6496;0,1654;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11143;0,1343;0,6118;0,0455;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11144;0,0407;0,6592;0,0553;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11145;0,0422;0,576;0,1752;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11146;0,8365;0,6158;0,0402;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11147;0,2041;0,5136;0,0143;Orta Risk;Dengeli Finansal Profil
-MST-11148;0,063;0,7072;0,0185;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11149;0,0224;0,5968;0,0425;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11150;0,0247;0,6352;0,0598;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11151;0,0426;0,5536;0,2288;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11152;0,8843;0,6323;0,5233;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11153;0,6839;0,6144;0,0151;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11154;0,4985;0,6568;0,4216;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11155;0,5127;0,6054;0,0939;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11156;0,2211;0,6568;0,3101;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11157;0,0703;0,4992;0,0108;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11158;0,1418;0,5632;0,0667;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11159;0,161;0,6901;0,0206;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11160;0,3305;0,5947;0,0308;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11161;0,1656;0,5648;0,2785;Orta Risk;Düşük Kredi Kayıt Notu
-MST-11162;0,0759;0,6176;0,1262;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11163;0,7259;0,6048;0,0798;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11164;0,6408;0,5856;0,5538;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11165;0,2132;0,5936;0,0597;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11166;0,1786;0,744;0,1341;Orta Risk;Düşük Teminat Karşılama
-MST-11167;0,3806;0,5787;0,0307;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11168;0,1045;0,6155;0,092;Orta Risk;Geçmiş Ödeme Gecikmesi
-MST-11169;0,0941;0,4352;0,0809;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11170;0,0439;0,6048;0,3282;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11171;0,7892;0,5899;0,6552;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11172;0,4742;0,6336;0,2959;Kritik Risk (Aksiyon Gerekli);Düşük Kredi Kayıt Notu
-MST-11173;0,275;0,7093;0,0908;Yüksek Risk;Düşük Teminat Karşılama
-MST-11174;0,2868;0,5984;0,8375;Yüksek Risk;Dengeli Finansal Profil
-MST-11175;0,2481;0,5608;0,207;Yüksek Risk;Dengeli Finansal Profil
-MST-11176;0,0181;0,5459;0,0947;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11177;0,7759;0,5888;0,6808;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11178;0,0546;0,6432;0,112;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11179;0,3397;0,528;0,2198;Yüksek Risk;Düşük Kredi Kayıt Notu
-MST-11180;0,1143;0,6005;0,0222;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11181;0,1571;0,5776;0,1116;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11182;0,3458;0,5707;0,2988;Yüksek Risk;Geçmiş Ödeme Gecikmesi
-MST-11183;0,6332;0,624;0,2623;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11184;0,4422;0,6437;0,0469;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11185;0,0258;0,612;0,2925;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11186;0,035;0,5683;0,3824;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11187;0,0149;0,6048;0,0158;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11188;0,8843;0,6084;0,1173;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11189;0,4744;0,612;0,2077;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11190;0,019;0,6464;0,1004;Düşük Risk (Güvenli);Dengeli Finansal Profil
-MST-11191;0,7499;0,6261;0,636;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
-MST-11192;0,0212;0,6088;0,2633;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
-MST-11193;0,9476;0,6272;0,0673;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11194;0,2628;0,6232;0,048;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11195;0,5466;0,576;0,0536;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11196;0,1123;0,75;0,088;Orta Risk;Düşük Teminat Karşılama
-MST-11197;0,1592;0,5776;0,0584;Orta Risk;Dengeli Finansal Profil
-MST-11198;0,8383;0,683;0,0802;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
-MST-11199;0,1684;0,6085;0,0315;Orta Risk;Yüksek Borç / Ciro Kaldıracı
-MST-11200;0,0079;0,5136;0,0476;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10001;0,0013;0,7051;0,1053;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10002;0,0006;0,5896;0,0326;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10003;0,1278;0,5675;0,0979;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10004;0,0056;0,6187;0,4076;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10005;0,0009;0,6158;0,022;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10006;0,0206;0,6024;0,0524;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10007;0,0004;0,5824;0,367;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10008;0,0011;0,5643;0,1714;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10009;0,0106;0,744;0,1823;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10010;0,0152;0,6144;0,0276;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10011;0,0103;0,6784;0,1153;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10012;0,0017;0,5424;0,0378;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10013;0,0005;0,6328;0,0584;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10014;0,0002;0,6267;0,0638;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10015;0,0003;0,5235;0,1132;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10016;0,0203;0,6432;0,051;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10017;0,013;0,572;0,1863;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10018;0,0009;0,6048;0,3478;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10019;0,0337;0,5882;0,3034;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10020;0,0011;0,5784;0,2265;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10021;0,0012;0,6688;0,0175;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10022;0,0037;0,5331;0,0876;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10023;0,0003;0,5632;0,0398;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10024;0,0045;0,5536;0,5914;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10025;0,013;0,592;0,1389;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10026;0,0254;0,6944;0,1497;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10027;0,001;0,6496;0,0405;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10028;0,016;0,6112;0,0813;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10029;0,04;0,664;0,2033;Orta Risk;Dengeli Finansal Profil
+MST-10030;0,0019;0,6256;0,1181;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10031;0,0026;0,6024;0,1308;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10032;0,0094;0,5328;0,6128;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10033;0,0006;0,6432;0,0446;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10034;0,0009;0,6672;0,0815;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10035;0,0112;0,696;0,2032;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10036;0,0006;0,6448;0,0253;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10037;0,0149;0,7168;0,1056;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10038;0,0003;0,6005;0,1871;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10039;0,002;0,632;0,2377;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10040;0,0008;0,5741;0,1962;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10041;0,0005;0,588;0,1235;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10042;0,1038;0,5403;0,4865;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10043;0,0101;0,5888;0,3546;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10044;0,0003;0,4384;0,0142;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10045;0,0035;0,5736;0,0295;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10046;0,0044;0,6272;0,1443;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10047;0,0505;0,6288;0,3413;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10048;0,001;0,6592;0,0168;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10049;0,001;0,6342;0,1078;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10050;0,0139;0,6016;0,5321;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10051;0,0507;0,6357;0,1622;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10052;0,0556;0,6277;0,1479;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10053;0,0014;0,5952;0,3525;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10054;0,0008;0,5632;0,1768;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10055;0,002;0,6288;0,2975;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10056;0,0009;0,58;0,2714;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10057;0,1023;0,592;0,1586;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10058;0,0175;0,6128;0,4829;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10059;0,0009;0,6797;0,0097;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10060;0,1414;0,6331;0,2259;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10061;0,0053;0,5781;0,074;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10062;0,0085;0,6347;0,0693;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10063;0,0315;0,549;0,6542;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10064;0,0031;0,5414;0,0293;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10065;0,023;0,6536;0,5616;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10066;0,0184;0,6064;0,0309;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10067;0,0008;0,5909;0,0769;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10068;0,0043;0,6816;0,4247;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10069;0,003;0,68;0,0805;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10070;0,0037;0,512;0,4898;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10071;0,016;0,5632;0,4787;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10072;0,0097;0,5912;0,0961;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10073;0,0044;0,6483;0,2272;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10074;0,0034;0,5904;0,1999;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10075;0,473;0,6235;0,2143;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10076;0,0033;0,6936;0,1044;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10077;0,0051;0,656;0,0225;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10078;0,0022;0,7296;0,0788;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10079;0,0118;0,5632;0,4788;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10080;0,0005;0,6456;0,0559;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10081;0,0006;0,6912;0,0095;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10082;0,0075;0,6288;0,0474;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10083;0,0028;0,6168;0,3317;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10084;0,0082;0,6331;0,3308;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10085;0,005;0,6325;0,2249;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10086;0,0012;0,5888;0,028;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10087;0,0004;0,6;0,0442;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10088;0,0026;0,75;0,4897;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10089;0,0069;0,66;0,6228;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10090;0,0249;0,592;0,4179;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10091;0,0003;0,5525;0,0441;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10092;0,0449;0,64;0,0236;Orta Risk;Dengeli Finansal Profil
+MST-10093;0,0011;0,5888;0,0688;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10094;0,0394;0,5984;0,1019;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10095;0,0234;0,6249;0,2275;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10096;0,0016;0,5584;0,0211;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10097;0,0095;0,7093;0,2327;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10098;0,1289;0,6086;0,1037;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10099;0,0011;0,5899;0,3771;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10100;0,0005;0,528;0,0668;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10101;0,0003;0,6005;0,0983;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10102;0,0019;0,7216;0,018;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10103;0,0019;0,5856;0,5448;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10104;0,0007;0,5696;0,124;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10105;0,0007;0,5648;0,1571;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10106;0,0052;0,552;0,0901;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10107;0,0159;0,6379;0,1953;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10108;0,0006;0,6027;0,0499;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10109;0,0011;0,528;0,5339;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10110;0,0007;0,5792;0,3079;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10111;0,0025;0,5291;0,0528;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10112;0,0011;0,6624;0,7;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10113;0,0007;0,6584;0,0267;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10114;0,002;0,6714;0,0169;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10115;0,0012;0,6293;0,0285;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10116;0,0991;0,6611;0,3647;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10117;0,0004;0,5344;0,0207;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10118;0,0005;0,692;0,0713;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10119;0,0004;0,5504;0,2639;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10120;0,0071;0,5088;0,2032;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10121;0,0097;0,5568;0,0258;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10122;0,0008;0,5894;0,0784;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10123;0,0012;0,6007;0,1521;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10124;0,0014;0,5594;0,0354;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10125;0,047;0,6148;0,0257;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10126;0,0007;0,6672;0,021;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10127;0,0005;0,6304;0,46;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10128;0,0052;0,75;0,1833;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10129;0,4026;0,6491;0,4276;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10130;0,0005;0,6469;0,008;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10131;0,0038;0,656;0,4461;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10132;0,001;0,5472;0,5272;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10133;0,0003;0,5088;0,0353;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10134;0,0042;0,6042;0,095;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10135;0,0018;0,5216;0,2349;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10136;0,0018;0,6528;0,0198;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10137;0,001;0,5517;0,1505;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10138;0,0303;0,6464;0,4956;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10139;0,1637;0,5536;0,1574;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10140;0,0196;0,6536;0,2142;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10141;0,0046;0,6224;0,5949;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10142;0,0315;0,5632;0,767;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10143;0,0023;0,6042;0,225;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10144;0,0027;0,6045;0,5013;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10145;0,0113;0,5819;0,1359;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10146;0,0025;0,5904;0,1071;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10147;0,001;0,6101;0,3005;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10148;0,0254;0,7072;0,0607;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10149;0,0023;0,6085;0,0088;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10150;0,0276;0,5808;0,1719;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10151;0,0103;0,6869;0,1311;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10152;0,0011;0,6384;0,0782;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10153;0,0041;0,6848;0,4886;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10154;0,0004;0,6344;0,024;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10155;0,0059;0,6573;0,0219;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10156;0,0024;0,6016;0,0416;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10157;0,0027;0,5941;0,0442;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10158;0,0008;0,5008;0,067;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10159;0,0222;0,6496;0,3895;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10160;0,0018;0,72;0,0555;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10161;0,0147;0,6008;0,5467;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10162;0,0321;0,6363;0,0632;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10163;0,0041;0,6464;0,0581;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10164;0,0003;0,6544;0,0326;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10165;0,0004;0,5781;0,0776;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10166;0,0005;0,6032;0,0561;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10167;0,0156;0,616;0,0304;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10168;0,0156;0,6288;0,1083;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10169;0,0013;0,5894;0,0239;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10170;0,0003;0,5707;0,0081;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10171;0,0012;0,6296;0,0249;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10172;0,0122;0,5808;0,502;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10173;0,0009;0,6864;0,1163;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10174;0,004;0,7061;0,3121;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10175;0,0194;0,6293;0,1719;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10176;0,0594;0,6592;0,3039;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10177;0,0012;0,5741;0,0515;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10178;0,1;0,5908;0,1367;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10179;0,0028;0,7008;0,0294;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10180;0,0014;0,4872;0,0539;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10181;0,0069;0,5568;0,0846;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10182;0,0014;0,7179;0,0077;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10183;0,0021;0,6426;0,1277;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10184;0,0156;0,6456;0,4418;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10185;0,0163;0,5911;0,525;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10186;0,0012;0,6613;0,217;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10187;0,0031;0,5952;0,5324;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10188;0,0065;0,5557;0,6844;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10189;0,0129;0,58;0,5533;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10190;0,001;0,6579;0,0526;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10191;0,0031;0,66;0,0685;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10192;0,0005;0,672;0,1032;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10193;0,0193;0,635;0,0805;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10194;0,0048;0,7056;0,26;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10195;0,0004;0,64;0,0205;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10196;0,0125;0,604;0,6549;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10197;0,0118;0,6291;0,3041;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10198;0,0009;0,5734;0,4348;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10199;0,0354;0,6016;0,2181;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10200;0,013;0,6936;0,3442;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10201;0,0158;0,6485;0,1864;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10202;0,0022;0,6112;0,615;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10203;0,0019;0,608;0,2771;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10204;0,001;0,6381;0,1751;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10205;0,0038;0,5856;0,1615;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10206;0,0405;0,6752;0,1373;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10207;0,0179;0,6299;0,0566;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10208;0,0012;0,6029;0,4231;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10209;0,004;0,6144;0,7263;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10210;0,0007;0,5254;0,2436;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10211;0,0122;0,6899;0,091;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10212;0,0005;0,6645;0,0375;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10213;0,0013;0,6187;0,07;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10214;0,0072;0,6336;0,0406;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10215;0,002;0,6547;0,1034;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10216;0,0013;0,6341;0,2341;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10217;0,0013;0,544;0,1626;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10218;0,0494;0,5765;0,092;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10219;0,1438;0,6128;0,653;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10220;0,0006;0,5376;0,2441;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10221;0,0126;0,584;0,3809;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10222;0,0412;0,6427;0,6565;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10223;0,0021;0,6872;0,027;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10224;0,0007;0,672;0,1953;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10225;0,0005;0,688;0,0297;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10226;0,1826;0,6379;0,6561;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10227;0,002;0,5958;0,0949;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10228;0,0086;0,6029;0,0291;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10229;0,0006;0,6445;0,2633;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10230;0,002;0,692;0,0377;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10231;0,0005;0,5712;0,087;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10232;0,0477;0,6317;0,757;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10233;0,0068;0,6253;0,3565;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10234;0,0053;0,75;0,2286;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10235;0,0045;0,5678;0,0157;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10236;0,0018;0,544;0,1327;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10237;0,0477;0,6272;0,0387;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10238;0,0013;0,5995;0,0525;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10239;0,0018;0,668;0,063;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10240;0,1935;0,5872;0,387;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10241;0,0067;0,596;0,07;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10242;0,0006;0,5984;0,0586;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10243;0,094;0,586;0,1058;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10244;0,0312;0,6502;0,1951;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10245;0,0007;0,5797;0,0429;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10246;0,0016;0,5504;0,0636;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10247;0,0121;0,5847;0,2194;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10248;0,0245;0,5728;0,1082;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10249;0,0028;0,5808;0,1097;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10250;0,0114;0,6592;0,1618;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10251;0,0314;0,75;0,2983;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10252;0,078;0,6459;0,3072;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10253;0,0008;0,6901;0,076;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10254;0,0019;0,6784;0,1355;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10255;0,0158;0,6987;0,242;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10256;0,001;0,6581;0,0763;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10257;0,0006;0,592;0,1479;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10258;0,0008;0,6387;0,0191;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10259;0,0327;0,5568;0,1572;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10260;0,1413;0,6328;0,131;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10261;0,1301;0,5472;0,5634;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10262;0,0013;0,6021;0,0173;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10263;0,0008;0,5715;0,0346;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10264;0,0036;0,5216;0,1675;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10265;0,0336;0,6832;0,0154;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10266;0,0025;0,6092;0,0776;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10267;0,1401;0,6807;0,3038;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10268;0,3477;0,5924;0,3928;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10269;0,0157;0,6067;0,5295;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10270;0,0011;0,6362;0,024;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10271;0,0006;0,656;0,065;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10272;0,1904;0,632;0,3778;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10273;0,0205;0,6176;0,0572;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10274;0,0009;0,6352;0,0695;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10275;0,0089;0,5733;0,1918;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10276;0,0017;0,544;0,0531;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10277;0,0004;0,5623;0,005;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10278;0,0054;0,5952;0,0202;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10279;0,0004;0,6496;0,0557;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10280;0,0404;0,6336;0,0384;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10281;0,0254;0,6048;0,294;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10282;0,0007;0,4949;0,1542;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10283;0,0403;0,5669;0,2287;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10284;0,0057;0,5975;0,0842;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10285;0,2954;0,6406;0,6063;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10286;0,0009;0,6624;0,2026;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10287;0,01;0,6168;0,2266;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10288;0,0009;0,6128;0,0295;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10289;0,0534;0,615;0,2789;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10290;0,0102;0,672;0,2127;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10291;0,1353;0,5783;0,1201;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10292;0,0064;0,5621;0,2845;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10293;0,0011;0,5744;0,2386;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10294;0,0046;0,6317;0,4342;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10295;0,0337;0,7456;0,1451;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10296;0,0451;0,6384;0,5296;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10297;0,0007;0,5504;0,0846;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10298;0,0033;0,6571;0,0756;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10299;0,0065;0,5992;0,0361;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10300;0,0007;0,5301;0,0489;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10301;0,013;0,6107;0,2366;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10302;0,0009;0,5976;0,1518;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10303;0,0088;0,6389;0,2754;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10304;0,0018;0,7312;0,0992;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10305;0,0017;0,5867;0,0905;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10306;0,2655;0,6544;0,1873;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10307;0,0004;0,6032;0,0324;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10308;0,0062;0,519;0,0811;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10309;0,002;0,6416;0,0357;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10310;0,0201;0,6386;0,0536;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10311;0,001;0,6069;0,1533;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10312;0,0055;0,6101;0,1225;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10313;0,001;0,6176;0,3032;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10314;0,0013;0,6539;0,0834;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10315;0,0008;0,6368;0,1977;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10316;0,0003;0,5376;0,0266;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10317;0,0011;0,656;0,0267;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10318;0,0006;0,6155;0,3712;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10319;0,0568;0,635;0,1956;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10320;0,0742;0,56;0,7593;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10321;0,0641;0,6093;0,0142;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10322;0,0059;0,6368;0,0181;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10323;0,0013;0,56;0,2091;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10324;0,0269;0,5677;0,2114;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10325;0,0051;0,6816;0,0188;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10326;0,0036;0,5965;0,0821;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10327;0,003;0,5952;0,1356;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10328;0,0222;0,648;0,1383;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10329;0,0009;0,6443;0,194;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10330;0,0009;0,6048;0,0212;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10331;0,0003;0,5259;0,1022;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10332;0,0014;0,5431;0,5145;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10333;0,0019;0,5968;0,0189;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10334;0,0002;0,624;0,0667;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10335;0,0306;0,6451;0,0926;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10336;0,0512;0,5856;0,1741;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10337;0,0016;0,576;0,2095;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10338;0,4039;0,624;0,6533;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10339;0,0098;0,5936;0,2473;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10340;0,0105;0,5744;0,0257;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10341;0,0024;0,5461;0,1721;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10342;0,0011;0,5616;0,0629;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10343;0,0005;0,6104;0,5254;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10344;0,0034;0,656;0,0095;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10345;0,0004;0,6181;0,2086;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10346;0,0102;0,68;0,2405;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10347;0,1267;0,6341;0,193;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10348;0,0016;0,564;0,5522;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10349;0,0088;0,5365;0,0604;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10350;0,0008;0,6048;0,008;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10351;0,0059;0,64;0,3605;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10352;0,0008;0,6088;0,0911;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10353;0,0037;0,6139;0,8476;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10354;0,0084;0,5952;0,2484;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10355;0,0784;0,6619;0,0835;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10356;0,0013;0,6022;0,2499;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10357;0,0031;0,656;0,0491;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10358;0,0034;0,6795;0,0271;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10359;0,0014;0,5536;0,2078;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10360;0,0003;0,5808;0,3356;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10361;0,0007;0,5975;0,0323;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10362;0,0262;0,6096;0,1985;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10363;0,0073;0,5792;0,1701;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10364;0,0098;0,6464;0,2753;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10365;0,0006;0,472;0,1692;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10366;0,0636;0,5843;0,0396;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10367;0,0005;0,5088;0,0483;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10368;0,0193;0,6312;0,1264;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10369;0,0017;0,7264;0,0391;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10370;0,0024;0,6421;0,2524;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10371;0,0221;0,5424;0,505;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10372;0,0006;0,6016;0,3146;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10373;0,0008;0,552;0,0516;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10374;0,0092;0,5845;0,0214;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10375;0,0007;0,6234;0,145;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10376;0,0019;0,5888;0,0421;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10377;0,0171;0,681;0,0997;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10378;0,0016;0,6176;0,0638;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10379;0,005;0,6325;0,0187;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10380;0,0011;0,6336;0,3336;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10381;0,0013;0,624;0,5665;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10382;0,0074;0,6064;0,6078;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10383;0,0011;0,6088;0,0164;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10384;0,0033;0,5792;0,1116;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10385;0,0032;0,6379;0,0133;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10386;0,0216;0,5632;0,5196;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10387;0,0002;0,6136;0,0302;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10388;0,0348;0,583;0,2803;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10389;0,0194;0,5914;0,5663;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10390;0,0098;0,5688;0,0813;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10391;0,0111;0,5435;0,044;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10392;0,2399;0,5499;0,171;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10393;0,0095;0,6053;0,3039;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10394;0,0157;0,5722;0,0955;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10395;0,0022;0,556;0,0837;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10396;0,0067;0,5997;0,3971;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10397;0,0098;0,6464;0,092;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10398;0,0004;0,5739;0,0244;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10399;0,0505;0,6598;0,0384;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10400;0,0042;0,6197;0,12;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10401;0,0137;0,4944;0,6086;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10402;0,0003;0,6112;0,03;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10403;0,0009;0,5152;0,0393;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10404;0,0019;0,5365;0,1391;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10405;0,0294;0,6445;0,168;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10406;0,003;0,5824;0,0388;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10407;0,0137;0,6342;0,355;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10408;0,0145;0,6208;0,1166;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10409;0,0041;0,6597;0,0186;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10410;0,0031;0,5732;0,0304;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10411;0,0033;0,5504;0,2102;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10412;0,0027;0,6448;0,4462;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10413;0,0084;0,6618;0,0323;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10414;0,0123;0,6048;0,0514;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10415;0,0025;0,5557;0,0294;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10416;0,0233;0,6304;0,6087;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10417;0,0052;0,6488;0,3701;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10418;0,0017;0,5664;0,1274;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10419;0,0003;0,5184;0,2545;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10420;0,0023;0,5976;0,0572;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10421;0,0005;0,6259;0,0445;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10422;0,019;0,5874;0,0877;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10423;0,0049;0,632;0,4193;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10424;0,0028;0,6345;0,3585;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10425;0,0008;0,5594;0,0621;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10426;0,001;0,6432;0,644;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10427;0,0003;0,5472;0,5743;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10428;0,0079;0,5744;0,1211;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10429;0,0011;0,656;0,0114;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10430;0,0394;0,608;0,3749;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10431;0,0006;0,6;0,2989;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10432;0,0082;0,596;0,4579;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10433;0,037;0,5099;0,2552;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10434;0,0142;0,5824;0,0772;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10435;0,0059;0,6016;0,5978;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10436;0,0017;0,5867;0,0105;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10437;0,0013;0,6368;0,1367;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10438;0,0013;0,6136;0,16;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10439;0,115;0,6272;0,1648;Yüksek Risk;Düşük Kredi Kayıt Notu
+MST-10440;0,0138;0,5856;0,1176;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10441;0,0007;0,6661;0,0114;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10442;0,0123;0,7376;0,0812;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10443;0,0715;0,72;0,576;Yüksek Risk;Düşük Kredi Kayıt Notu
+MST-10444;0,0004;0,6005;0,0853;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10445;0,0004;0,5579;0,2825;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10446;0,0498;0,5835;0,0276;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10447;0,0003;0,5675;0,0547;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10448;0,0077;0,6944;0,0536;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10449;0,0138;0,6592;0,0981;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10450;0,0002;0,5744;0,0177;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10451;0,0009;0,672;0,0437;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10452;0,0006;0,7221;0,0183;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10453;0,0038;0,6131;0,4873;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10454;0,0014;0,5685;0,0363;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10455;0,0005;0,6336;0,2707;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10456;0,0028;0,6086;0,6008;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10457;0,0007;0,5997;0,0411;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10458;0,1562;0,6395;0,2673;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10459;0,0024;0,6069;0,1047;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10460;0,0015;0,5587;0,0353;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10461;0,0014;0,584;0,3871;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10462;0,0017;0,6091;0,0925;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10463;0,5375;0,72;0,8186;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10464;0,001;0,5488;0,0308;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10465;0,0008;0,6944;0,1715;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10466;0,0004;0,576;0,2366;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10467;0,0006;0,5669;0,0429;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10468;0,0005;0,6;0,0254;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10469;0,0023;0,6192;0,0525;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10470;0,0097;0,6248;0,0212;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10471;0,0011;0,6464;0,0092;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10472;0,0048;0,5899;0,1515;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10473;0,0037;0,5376;0,0579;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10474;0,0242;0,6112;0,1023;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10475;0,0015;0,649;0,181;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10476;0,0008;0,552;0,0461;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10477;0,0185;0,5952;0,1038;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10478;0,0013;0,5611;0,2285;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10479;0,0119;0,6368;0,4281;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10480;0,0005;0,5696;0,1438;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10481;0,2625;0,6185;0,1151;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10482;0,004;0,656;0,0254;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10483;0,0007;0,6272;0,0166;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10484;0,0005;0,524;0,0408;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10485;0,0477;0,5936;0,1678;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10486;0,0024;0,6064;0,0961;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10487;0,0012;0,5594;0,0353;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10488;0,0009;0,6136;0,0988;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10489;0,0008;0,5504;0,1913;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10490;0,005;0,592;0,0608;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10491;0,0007;0,6656;0,1397;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10492;0,0003;0,6056;0,0352;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10493;0,0025;0,656;0,0125;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10494;0,0035;0,6253;0,1334;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10495;0,0003;0,576;0,0492;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10496;0,0009;0,5754;0,022;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10497;0,0026;0,5365;0,1172;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10498;0,003;0,6376;0,7607;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10499;0,0037;0,6464;0,145;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10500;0,0023;0,6483;0,0723;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10501;0,0024;0,5813;0,0542;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10502;0,0311;0,665;0,093;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10503;0,1402;0,6451;0,5575;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10504;0,0007;0,5792;0,1561;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10505;0,036;0,7349;0,5108;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10506;0,0013;0,6464;0,1205;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10507;0,0013;0,6496;0,0508;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10508;0,0006;0,5632;0,0159;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10509;0,0297;0,5888;0,1997;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10510;0,0103;0,6517;0,1118;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10511;0,0063;0,6194;0,0877;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10512;0,0003;0,5888;0,1729;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10513;0,155;0,5376;0,815;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10514;0,0128;0,5478;0,3084;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10515;0,0007;0,6158;0,0094;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10516;0,0031;0,6477;0,2;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10517;0,0541;0,704;0,2727;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10518;0,0052;0,6091;0,0885;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10519;0,0043;0,551;0,1754;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10520;0,0005;0,5456;0,1276;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10521;0,0006;0,6432;0,6151;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10522;0,0007;0,6352;0,0456;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10523;0,0234;0,5984;0,0295;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10524;0,0009;0,5901;0,0117;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10525;0,0175;0,6219;0,311;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10526;0,0127;0,6208;0,0522;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10527;0,0464;0,5504;0,0833;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10528;0,0308;0,5312;0,1172;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10529;0,0035;0,5792;0,1964;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10530;0,4631;0,6331;0,7686;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10531;0,0038;0,6187;0,2223;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10532;0,0037;0,5077;0,4084;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10533;0,0407;0,6163;0,3162;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10534;0,012;0,668;0,2214;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10535;0,0276;0,5882;0,3247;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10536;0,0094;0,6328;0,8003;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10537;0,0005;0,6688;0,1538;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10538;0,0057;0,5464;0,2351;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10539;0,0017;0,6778;0,0681;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10540;0,0144;0,4848;0,102;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10541;0,0012;0,6448;0,0234;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10542;0,0309;0,6688;0,0975;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10543;0,007;0,6355;0,1012;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10544;0,0019;0,5368;0,1797;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10545;0,0032;0,6576;0,0452;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10546;0,0246;0,6;0,0721;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10547;0,0666;0,5504;0,1732;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10548;0,0015;0,6475;0,0275;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10549;0,0007;0,5776;0,0454;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10550;0,01;0,7072;0,8146;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10551;0,0162;0,644;0,2168;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10552;0,006;0,592;0,6606;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10553;0,0665;0,5744;0,0637;Orta Risk;Dengeli Finansal Profil
+MST-10554;0,0128;0,7413;0,5278;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10555;0,0144;0,548;0,1124;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10556;0,0927;0,6103;0,2385;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10557;0,0128;0,6344;0,3517;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10558;0,0112;0,6144;0,0392;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10559;0,0005;0,5648;0,2355;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10560;0,0447;0,6648;0,3815;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10561;0,001;0,6528;0,1916;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10562;0,0004;0,6149;0,3912;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10563;0,0006;0,5728;0,0662;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10564;0,0003;0,5792;0,0105;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10565;0,0004;0,5195;0,0209;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10566;0,001;0,552;0,1299;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10567;0,3928;0,5997;0,6662;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10568;0,0227;0,5784;0,0407;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10569;0,0011;0,6003;0,0695;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10570;0,0012;0,5952;0,3933;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10571;0,0008;0,592;0,1591;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10572;0,0006;0,6213;0,0199;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10573;0,024;0,6144;0,1108;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10574;0,0005;0,5536;0,0769;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10575;0,0025;0,5408;0,0259;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10576;0,0978;0,75;0,1999;Yüksek Risk;Düşük Kredi Kayıt Notu
+MST-10577;0,0005;0,6501;0,0138;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10578;0,0061;0,6144;0,1766;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10579;0,0641;0,6037;0,149;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10580;0,0036;0,4736;0,2645;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10581;0,0023;0,5824;0,0856;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10582;0,0026;0,5941;0,0751;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10583;0,0205;0,5984;0,1428;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10584;0,2113;0,5975;0,2225;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10585;0,0055;0,6581;0,0478;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10586;0,0435;0,5216;0,1589;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10587;0,0033;0,75;0,0219;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10588;0,0912;0,6212;0,12;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10589;0,0055;0,648;0,022;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10590;0,0019;0,5328;0,0511;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10591;0,0116;0,6139;0,1273;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10592;0,0008;0,6;0,2282;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10593;0,0006;0,5648;0,0309;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10594;0,0007;0,6416;0,085;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10595;0,0005;0,5946;0,1013;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10596;0,0013;0,5976;0,0389;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10597;0,0003;0,5136;0,0524;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10598;0,0018;0,4864;0,3341;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10599;0,1377;0,5371;0,3776;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10600;0,0025;0,6379;0,0539;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10601;0,0004;0,5619;0,0243;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10602;0,0004;0,5555;0,1722;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10603;0,0068;0,644;0,1641;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10604;0,0236;0,5916;0,2366;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10605;0,0065;0,5696;0,0789;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10606;0,0023;0,5163;0,0294;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10607;0,0006;0,6432;0,1162;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10608;0,008;0,6216;0,076;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10609;0,0006;0,6187;0,0211;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10610;0,0133;0,5805;0,3235;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10611;0,01;0,6667;0,0989;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10612;0,0011;0,5899;0,0749;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10613;0,0014;0,6672;0,024;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10614;0,0181;0,6099;0,1589;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10615;0,0007;0,6245;0,0311;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10616;0,0062;0,5669;0,3326;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10617;0,5569;0,6491;0,5685;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10618;0,0045;0,5728;0,0714;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10619;0,0016;0,4843;0,0292;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10620;0,0853;0,6393;0,6245;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10621;0,0041;0,6128;0,2968;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10622;0,0019;0,6221;0,2773;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10623;0,0235;0,6011;0,188;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10624;0,0555;0,6184;0,0283;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10625;0,0029;0,608;0,0424;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10626;0,0888;0,6317;0,2284;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10627;0,0046;0,6413;0,0483;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10628;0,0424;0,6103;0,3444;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10629;0,001;0,6352;0,1461;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10630;0,0898;0,7104;0,2737;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10631;0,0044;0,5528;0,544;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10632;0,0141;0,6688;0,4706;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10633;0,0254;0,6485;0,3786;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10634;0,0007;0,553;0,0285;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10635;0,002;0,6176;0,1199;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10636;0,01;0,5536;0,0442;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10637;0,0348;0,5736;0,7084;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10638;0,0006;0,5952;0,4687;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10639;0,0035;0,6192;0,4129;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10640;0,0012;0,5845;0,71;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10641;0,0099;0,5893;0,0442;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10642;0,0011;0,5483;0,336;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10643;0,0002;0,5627;0,1548;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10644;0,0227;0,56;0,5811;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10645;0,0102;0,6256;0,0602;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10646;0,0584;0,6432;0,0295;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10647;0,0007;0,6384;0,3453;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10648;0,0014;0,5363;0,1917;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10649;0,0005;0,5968;0,7375;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10650;0,0873;0,448;0,2063;Yüksek Risk;Düşük Kredi Kayıt Notu
+MST-10651;0,0011;0,5877;0,0306;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10652;0,0186;0,648;0,0689;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10653;0,0101;0,6298;0,1135;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10654;0,0018;0,5608;0,083;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10655;0,0158;0,633;0,1097;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10656;0,0042;0,4576;0,1423;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10657;0,0032;0,604;0,3601;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10658;0,0003;0,5232;0,237;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10659;0,0008;0,656;0,0298;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10660;0,0027;0,75;0,0236;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10661;0,0004;0,6373;0,0286;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10662;0,0008;0,5875;0,0194;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10663;0,0192;0,567;0,5688;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10664;0,0016;0,6197;0,0351;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10665;0,0348;0,628;0,2353;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10666;0,0005;0,6099;0,0094;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10667;0,0008;0,5818;0,1595;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10668;0,4067;0,6298;0,289;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10669;0,0093;0,584;0,1932;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10670;0,0007;0,6512;0,3303;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10671;0,003;0,5659;0,0241;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10672;0,0006;0,4576;0,0899;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10673;0,0362;0,5749;0,4593;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10674;0,1018;0,6089;0,3271;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10675;0,0117;0,6032;0,6161;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10676;0,0029;0,6323;0,5706;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10677;0,0014;0,6496;0,2174;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10678;0,0004;0,7072;0,0276;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10679;0,3513;0,6569;0,6061;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10680;0,0048;0,5941;0,0823;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10681;0,0107;0,5856;0,1398;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10682;0,2904;0,6552;0,1609;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10683;0,0283;0,6261;0,1701;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10684;0,0149;0,6;0,3801;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10685;0,0015;0,496;0,0287;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10686;0,0042;0,6952;0,0799;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10687;0,0247;0,5845;0,7509;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10688;0,1529;0,592;0,1676;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10689;0,0004;0,5856;0,0645;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10690;0,0006;0,5773;0,0865;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10691;0,0015;0,672;0,0299;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10692;0,0018;0,64;0,2794;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10693;0,0021;0,5626;0,2323;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10694;0,0011;0,5637;0,0125;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10695;0,0196;0,6656;0,241;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10696;0,0142;0,5926;0,3093;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10697;0,0033;0,6048;0,0281;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10698;0,0006;0,5768;0,0284;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10699;0,016;0,6336;0,2618;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10700;0,0009;0,6368;0,0236;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10701;0,0448;0,6112;0,6208;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10702;0,0485;0,6677;0,0391;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10703;0,0015;0,6363;0,1598;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10704;0,0131;0,5776;0,6285;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10705;0,0137;0,7392;0,3159;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10706;0,0051;0,5909;0,0202;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10707;0,0035;0,5024;0,2651;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10708;0,0074;0,5557;0,1978;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10709;0,1011;0,6067;0,1669;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10710;0,0008;0,6416;0,2264;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10711;0,01;0,6104;0,0518;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10712;0,142;0,6547;0,6968;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10713;0,0004;0,6;0,0297;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10714;0,0004;0,576;0,1809;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10715;0,0013;0,656;0,027;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10716;0,0239;0,5824;0,5798;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10717;0,0082;0,5541;0,5494;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10718;0,009;0,6096;0,6698;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10719;0,0007;0,5688;0,1616;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10720;0,0055;0,5939;0,2179;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10721;0,0008;0,6496;0,4606;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10722;0,0326;0,6448;0,0322;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10723;0,0076;0,64;0,0578;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10724;0,002;0,5632;0,0579;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10725;0,0003;0,6048;0,0394;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10726;0,0865;0,6021;0,9059;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10727;0,0029;0,4904;0,215;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10728;0,1185;0,6997;0,0325;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10729;0,0103;0,5696;0,0734;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10730;0,1738;0,6336;0,2374;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10731;0,0263;0,5477;0,6493;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10732;0,0134;0,6752;0,2064;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10733;0,2421;0,6776;0,5362;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10734;0,0988;0,624;0,2675;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10735;0,0016;0,5936;0,122;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10736;0,0009;0,6224;0,0225;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10737;0,0209;0,5925;0,088;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10738;0,1352;0,6165;0,4633;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10739;0,0075;0,656;0,1809;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10740;0,0028;0,5536;0,246;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10741;0,0012;0,5312;0,0598;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10742;0,001;0,56;0,0834;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10743;0,0006;0,6368;0,0476;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10744;0,0027;0,6234;0,0673;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10745;0,0018;0,6581;0,2788;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10746;0,0006;0,4976;0,1282;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10747;0,1901;0,6005;0,212;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10748;0,0183;0,6792;0,3167;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10749;0,0007;0,62;0,2174;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10750;0,1176;0,6507;0,2278;Yüksek Risk;Düşük Kredi Kayıt Notu
+MST-10751;0,0048;0,6272;0,4006;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10752;0,0006;0,5544;0,0369;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10753;0,0265;0,64;0,0756;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10754;0,005;0,5435;0,6861;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10755;0,1192;0,6665;0,0249;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10756;0,0018;0,6635;0,0599;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10757;0,0324;0,6464;0,7668;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10758;0,0031;0,6085;0,1186;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10759;0,0005;0,6336;0,045;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10760;0,0008;0,5216;0,0647;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10761;0,0054;0,5896;0,0242;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10762;0,0114;0,5943;0,3496;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10763;0,0132;0,555;0,2996;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10764;0,0031;0,6336;0,1097;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10765;0,0005;0,6514;0,6751;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10766;0,003;0,5296;0,3218;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10767;0,1113;0,6112;0,412;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10768;0,0088;0,5488;0,1411;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10769;0,0203;0,624;0,0221;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10770;0,0186;0,6123;0,0544;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10771;0,136;0,6336;0,0427;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10772;0,0051;0,5896;0,7502;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10773;0,0002;0,5781;0,0227;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10774;0,003;0,5778;0,0297;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10775;0,0037;0,5952;0,0187;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10776;0,0161;0,6368;0,9067;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10777;0,0169;0,5792;0,3706;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10778;0,0025;0,5888;0,5664;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10779;0,0135;0,5689;0,4842;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10780;0,0004;0,4832;0,4113;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10781;0,0016;0,6138;0,2417;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10782;0,0156;0,6229;0,5604;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10783;0,0022;0,6253;0,0165;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10784;0,0005;0,6103;0,0181;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10785;0,0033;0,6085;0,0287;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10786;0,0011;0,608;0,2372;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10787;0,001;0,5536;0,1467;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10788;0,0384;0,5721;0,1467;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10789;0,0277;0,588;0,1555;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10790;0,0041;0,6112;0,2666;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10791;0,0043;0,656;0,2556;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10792;0,0075;0,75;0,0898;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10793;0,0008;0,5909;0,0101;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10794;0,0013;0,7072;0,1873;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10795;0,0032;0,624;0,1317;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10796;0,006;0,6624;0,2077;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10797;0,1821;0,5544;0,0998;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10798;0,0036;0,6528;0,2378;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10799;0,0031;0,6176;0,4363;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10800;0,0023;0,608;0,0377;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10801;0,0005;0,5893;0,2055;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10802;0,0012;0,5778;0,1135;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10803;0,0008;0,5984;0,258;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10804;0,0083;0,6138;0,0488;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10805;0,0027;0,6112;0,1091;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10806;0,0481;0,6437;0,7326;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10807;0,005;0,6101;0,2229;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10808;0,0038;0,656;0,0146;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10809;0,0012;0,6165;0,0487;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10810;0,0951;0,6725;0,1398;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10811;0,0012;0,68;0,0304;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10812;0,0032;0,6955;0,013;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10813;0,002;0,5456;0,3871;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10814;0,003;0,594;0,0764;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10815;0,0053;0,75;0,2626;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10816;0,0012;0,5728;0,2428;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10817;0,0066;0,6112;0,1249;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10818;0,0004;0,5688;0,0323;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10819;0,0014;0,6603;0,0164;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10820;0,0264;0,6605;0,0095;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10821;0,0479;0,6277;0,0995;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10822;0,0004;0,6256;0,5048;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10823;0,0003;0,496;0,0188;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10824;0,0009;0,5664;0,0588;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10825;0,0004;0,5744;0,0216;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10826;0,0011;0,648;0,09;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10827;0,0005;0,528;0,0286;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10828;0,0106;0,6837;0,4114;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10829;0,0003;0,512;0,0263;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10830;0,0005;0,5856;0,0905;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10831;0,1196;0,631;0,1448;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10832;0,01;0,5499;0,1273;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10833;0,005;0,6688;0,0814;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10834;0,0019;0,5728;0,1257;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10835;0,0012;0,6016;0,0185;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10836;0,0017;0,5376;0,0438;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10837;0,0009;0,5688;0,0538;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10838;0,2204;0,5888;0,1344;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10839;0,0031;0,5576;0,0767;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10840;0,0035;0,4544;0,2367;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10841;0,195;0,6875;0,1137;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10842;0,0002;0,5632;0,0489;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10843;0,0005;0,5925;0,0453;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10844;0,0007;0,5568;0,0917;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10845;0,0063;0,56;0,1358;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10846;0,0007;0,608;0,0209;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10847;0,0004;0,5397;0,3686;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10848;0,2517;0,5243;0,7551;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10849;0,0025;0,5296;0,802;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10850;0,0398;0,6464;0,5925;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10851;0,0008;0,6688;0,0561;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10852;0,0003;0,5504;0,0114;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10853;0,006;0,6022;0,824;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10854;0,4239;0,6061;0,4963;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10855;0,0013;0,5968;0,1774;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10856;0,0084;0,75;0,1156;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10857;0,0074;0,5797;0,4893;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10858;0,0012;0,6533;0,2115;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10859;0,0019;0,624;0,1407;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10860;0,5131;0,6011;0,5913;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10861;0,0018;0,6711;0,1937;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10862;0,0016;0,6176;0,1112;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10863;0,0211;0,6029;0,1999;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10864;0,064;0,6201;0,4298;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10865;0,0092;0,648;0,2352;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10866;0,0005;0,6437;0,0321;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10867;0,0009;0,6027;0,059;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10868;0,0556;0,5739;0,7717;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10869;0,0008;0,6229;0,0247;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10870;0,2947;0,5902;0,9134;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10871;0,0034;0,5872;0,09;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10872;0,0101;0,5632;0,0474;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10873;0,0029;0,5952;0,1814;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10874;0,0102;0,5787;0,0933;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10875;0,0002;0,5976;0,4489;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10876;0,0125;0,6928;0,2552;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10877;0,0005;0,6272;0,1691;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10878;0,004;0,656;0,0716;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10879;0,0019;0,5624;0,2283;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10880;0,0008;0,7072;0,0424;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10881;0,0186;0,5952;0,1804;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10882;0,0007;0,6496;0,335;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10883;0,0011;0,6568;0,0388;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10884;0,0057;0,5995;0,0175;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10885;0,003;0,6317;0,0916;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10886;0,0003;0,5624;0,3005;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10887;0,0682;0,6918;0,0676;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10888;0,0039;0,64;0,0287;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10889;0,0042;0,5632;0,2138;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10890;0,0072;0,6288;0,3153;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10891;0,0013;0,5621;0,2276;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10892;0,0008;0,6544;0,1174;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10893;0,0087;0,48;0,1995;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10894;0,0005;0,6;0,0129;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10895;0,01;0,656;0,2281;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10896;0,0777;0,5888;0,0858;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10897;0,0046;0,535;0,0921;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10898;0,0141;0,5816;0,1642;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10899;0,0163;0,64;0,2056;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10900;0,0068;0,6953;0,017;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10901;0,0266;0,608;0,4017;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10902;0,0236;0,592;0,8009;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10903;0,0111;0,6272;0,1412;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10904;0,0539;0,6224;0,1236;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10905;0,0045;0,6091;0,1284;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10906;0,0071;0,5288;0,5724;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10907;0,0006;0,624;0,5519;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10908;0,041;0,5739;0,114;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10909;0,0164;0,5909;0,1533;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10910;0,0005;0,6167;0,0267;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10911;0,0025;0,6688;0,0289;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10912;0,0376;0,6635;0,0611;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10913;0,0402;0,7088;0,1778;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10914;0,0426;0,6272;0,569;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10915;0,003;0,5712;0,3128;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10916;0,0008;0,6016;0,073;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10917;0,1235;0,604;0,0393;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10918;0,0008;0,6251;0,0818;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10919;0,0086;0,6208;0,2739;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10920;0,566;0,6632;0,1301;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10921;0,006;0,5965;0,0628;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10922;0,1967;0,632;0,2412;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10923;0,0016;0,6187;0,1209;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10924;0,0006;0,6064;0,0211;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10925;0,0011;0,6725;0,4454;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10926;0,1011;0,6195;0,0404;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10927;0,0007;0,5952;0,1147;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10928;0,001;0,6259;0,0127;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10929;0,0005;0,6758;0,0226;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10930;0,0319;0,5838;0,0638;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10931;0,0009;0,5493;0,0905;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10932;0,0717;0,6118;0,2211;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10933;0,0004;0,5816;0,0355;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10934;0,0037;0,5744;0,147;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10935;0,0474;0,656;0,1443;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10936;0,246;0,6251;0,7035;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10937;0,0028;0,6059;0,1187;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10938;0,0063;0,6133;0,103;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10939;0,0009;0,6272;0,1725;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10940;0,2353;0,6008;0,0859;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10941;0,0424;0,5131;0,1775;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10942;0,001;0,6272;0,0189;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10943;0,0049;0,5786;0,1728;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10944;0,0861;0,6347;0,1413;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10945;0,0056;0,608;0,076;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10946;0,0008;0,5755;0,1979;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10947;0,0016;0,5621;0,0301;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10948;0,004;0,647;0,0426;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10949;0,0015;0,7168;0,0513;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10950;0,0168;0,6752;0,1533;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10951;0,003;0,6696;0,1817;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10952;0,0008;0,5936;0,1538;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10953;0,0018;0,592;0,2913;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10954;0,016;0,6229;0,4355;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10955;0,0035;0,6656;0,0441;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10956;0,1595;0,6309;0,039;Kritik Risk (Aksiyon Gerekli);Yüksek Borç / Ciro Kaldıracı
+MST-10957;0,2485;0,6426;0,7287;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-10958;0,0003;0,5478;0,0164;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10959;0,0067;0,5632;0,1506;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10960;0,0009;0,6158;0,064;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10961;0,0046;0,6432;0,0458;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10962;0,0005;0,6042;0,3454;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10963;0,0545;0,5776;0,2461;Orta Risk;Düşük Kredi Kayıt Notu
+MST-10964;0,0016;0,6088;0,0507;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10965;0,0078;0,6165;0,2172;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10966;0,0005;0,6133;0,0348;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10967;0,0357;0,6128;0,2375;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-10968;0,0016;0,6272;0,8555;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10969;0,0005;0,6256;0,0193;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10970;0,012;0,7264;0,0986;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10971;0,0003;0,5893;0,0643;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10972;0,0006;0,5973;0,0774;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10973;0,0009;0,6768;0,0185;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10974;0,0015;0,75;0,3941;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10975;0,0016;0,5936;0,0317;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10976;0,0089;0,6763;0,5718;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10977;0,0157;0,5504;0,1947;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-10978;0,0006;0,6272;0,1073;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10979;0,0015;0,6075;0,0278;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10980;0,04;0,6092;0,6096;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10981;0,001;0,6088;0,0994;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10982;0,0007;0,5424;0,5059;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10983;0,0134;0,6022;0,1215;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10984;0,0985;0,5988;0,1527;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10985;0,0454;0,5888;0,0636;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-10986;0,0014;0,6773;0,0551;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10987;0,0004;0,5939;0,4441;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10988;0,0003;0,5224;0,0408;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10989;0,0266;0,75;0,262;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10990;0,0011;0,5424;0,0649;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-10991;0,0023;0,5619;0,1044;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10992;0,0006;0,5952;0,2084;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10993;0,0006;0,5557;0,426;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10994;0,0004;0,624;0,0551;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10995;0,0103;0,6616;0,0515;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-10996;0,0902;0,6656;0,433;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-10997;0,0049;0,7072;0,0654;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-10998;0,0004;0,532;0,1657;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-10999;0,0013;0,6256;0,0329;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11000;0,0009;0,4816;0,4728;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11001;0,0037;0,5934;0,031;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11002;0,0082;0,5621;0,0518;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11003;0,0028;0,6112;0,457;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11004;0,0011;0,6248;0,2654;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11005;0,0081;0,6784;0,0797;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11006;0,0045;0,7168;0,1895;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11007;0,0009;0,6256;0,0381;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11008;0,0024;0,6368;0,0133;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11009;0,0045;0,656;0,02;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11010;0,0054;0,6645;0,0162;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11011;0,0005;0,6048;0,0368;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11012;0,0003;0,644;0,0171;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11013;0,0004;0,5696;0,359;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11014;0,0027;0,5912;0,0379;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11015;0,0054;0,5384;0,2781;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11016;0,0011;0,6464;0,0245;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11017;0,0014;0,5973;0,4714;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11018;0,0158;0,6373;0,685;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11019;0,0135;0,6086;0,5912;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11020;0,0137;0,5555;0,1844;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11021;0,0014;0,528;0,1486;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11022;0,0014;0,5835;0,0129;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11023;0,0034;0,5888;0,2609;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11024;0,0014;0,5792;0,0439;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11025;0,0023;0,6976;0,0623;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11026;0,0022;0,4627;0,0964;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11027;0,0051;0,6272;0,3675;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11028;0,0006;0,7008;0,1115;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11029;0,0166;0,6517;0,5417;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11030;0,0853;0,6163;0,6757;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11031;0,014;0,6421;0,7579;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11032;0,0273;0,6352;0,6919;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11033;0,0005;0,6528;0,0327;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11034;0,001;0,5781;0,5458;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11035;0,0182;0,5544;0,1107;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11036;0,0035;0,6848;0,1055;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11037;0,0005;0,648;0,4057;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11038;0,286;0,5792;0,2012;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-11039;0,0483;0,5312;0,1574;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11040;0,0021;0,656;0,0771;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11041;0,0219;0,6192;0,3683;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11042;0,0098;0,622;0,0768;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11043;0,0004;0,5672;0,0744;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11044;0,002;0,5771;0,5413;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11045;0,0011;0,6075;0,0648;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11046;0,0174;0,5936;0,0689;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11047;0,0015;0,6805;0,0282;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11048;0,0107;0,5888;0,3323;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11049;0,0024;0,5461;0,1031;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11050;0,0004;0,5744;0,0081;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11051;0,0008;0,5696;0,0203;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11052;0,0471;0,6187;0,1592;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11053;0,0014;0,6101;0,1469;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11054;0,0006;0,624;0,0559;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11055;0,0053;0,6164;0,1485;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11056;0,1254;0,6181;0,5518;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11057;0,0593;0,6312;0,0686;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-11058;0,0139;0,5496;0,1343;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11059;0,0008;0,656;0,016;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11060;0,0012;0,6067;0,1611;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11061;0,0165;0,672;0,5427;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11062;0,0167;0,6222;0,2625;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11063;0,0238;0,6496;0,0608;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11064;0,0948;0,6378;0,3601;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11065;0,0008;0,6643;0,0659;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11066;0,0005;0,6352;0,009;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11067;0,0004;0,5259;0,0508;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11068;0,002;0,6528;0,037;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11069;0,004;0,6544;0,2193;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11070;0,0499;0,5464;0,2595;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11071;0,0012;0,6251;0,0537;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11072;0,0149;0,6197;0,0222;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11073;0,0011;0,6741;0,1087;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11074;0,0009;0,5824;0,1203;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11075;0,6738;0,5957;0,1628;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-11076;0,0656;0,6075;0,2361;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-11077;0,0524;0,5931;0,5174;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11078;0,0044;0,6;0,079;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11079;0,0094;0,6157;0,0309;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11080;0,0018;0,6512;0,6959;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11081;0,0141;0,6496;0,023;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-11082;0,0008;0,6424;0,0241;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11083;0,0005;0,5813;0,0354;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11084;0,0013;0,5899;0,2122;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11085;0,013;0,66;0,212;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11086;0,0409;0,6893;0,1113;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-11087;0,0005;0,5552;0,4434;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11088;0,0075;0,6592;0,3586;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11089;0,0026;0,6443;0,1345;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11090;0,0009;0,5914;0,0475;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11091;0,0005;0,5856;0,0391;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11092;0,001;0,7136;0,1979;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11093;0,0017;0,6272;0,0759;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11094;0,0496;0,5531;0,8152;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11095;0,0016;0,5952;0,2312;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11096;0,0006;0,528;0,1127;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11097;0,0029;0,5734;0,071;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11098;0,0062;0,5776;0,1585;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11099;0,0047;0,5152;0,7378;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-11100;0,0329;0,672;0,8652;Orta Risk;Düşük Kredi Kayıt Notu
+MST-11101;0,1385;0,6731;0,7092;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11102;0,0021;0,7136;0,0157;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11103;0,3857;0,6208;0,1868;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-11104;0,005;0,5936;0,1307;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11105;0,0166;0,6416;0,6351;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11106;0,1666;0,6016;0,0896;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-11107;0,0024;0,6448;0,0269;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11108;0,0008;0,5964;0,0321;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11109;0,0058;0,6184;0,2143;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11110;0,0019;0,628;0,3474;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11111;0,0022;0,672;0,5458;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11112;0,0042;0,5696;0,5739;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11113;0,0107;0,5896;0,0905;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11114;0,0004;0,5387;0,0516;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11115;0,001;0,6918;0,0137;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11116;0,001;0,6267;0,0263;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11117;0,0102;0,6968;0,042;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11118;0,2707;0,6629;0,1665;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-11119;0,0005;0,6288;0,2038;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11120;0,0003;0,5816;0,0947;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11121;0,0005;0,5581;0,1058;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11122;0,0003;0,5486;0,0254;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11123;0,0005;0,5632;0,0978;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11124;0,038;0,6408;0,278;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11125;0,0006;0,5709;0,0466;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11126;0,0068;0,5872;0,0808;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11127;0,0003;0,6336;0,3472;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11128;0,0135;0,576;0,4791;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-11129;0,0026;0,572;0,4275;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11130;0,0003;0,6517;0,0048;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11131;0,0695;0,5963;0,1726;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11132;0,0015;0,5848;0,1229;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11133;0,0028;0,7056;0,1546;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11134;0,0012;0,5664;0,0295;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11135;0,0015;0,5776;0,0424;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11136;0,001;0,6816;0,107;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11137;0,0004;0,5973;0,0094;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11138;0,0726;0,6635;0,3321;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11139;0,0008;0,5605;0,0346;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11140;0,004;0,6624;0,1966;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11141;0,0004;0,5792;0,0488;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11142;0,0048;0,6496;0,1654;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11143;0,0003;0,6118;0,0455;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11144;0,0011;0,6592;0,0553;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11145;0,0016;0,576;0,1752;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11146;0,0853;0,6158;0,0402;Yüksek Risk;Yüksek Borç / Ciro Kaldıracı
+MST-11147;0,0007;0,5136;0,0143;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11148;0,0004;0,7072;0,0185;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11149;0,0007;0,5968;0,0425;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11150;0,0006;0,6352;0,0598;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11151;0,0018;0,5536;0,2288;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11152;0,072;0,6323;0,5233;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11153;0,0032;0,6144;0,0151;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11154;0,035;0,6568;0,4216;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-11155;0,0631;0,6054;0,0939;Orta Risk;Yüksek Borç / Ciro Kaldıracı
+MST-11156;0,0013;0,6568;0,3101;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11157;0,0008;0,4992;0,0108;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11158;0,0005;0,5632;0,0667;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11159;0,0042;0,6901;0,0206;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11160;0,0037;0,5947;0,0308;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11161;0,0046;0,5648;0,2785;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-11162;0,0022;0,6176;0,1262;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11163;0,0143;0,6048;0,0798;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11164;0,0248;0,5856;0,5538;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11165;0,0007;0,5936;0,0597;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11166;0,0056;0,744;0,1341;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11167;0,0027;0,5787;0,0307;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11168;0,0011;0,6155;0,092;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11169;0,0021;0,4352;0,0809;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11170;0,0029;0,6048;0,3282;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11171;0,0222;0,5899;0,6552;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11172;0,0422;0,6336;0,2959;Orta Risk;Düşük Kredi Kayıt Notu
+MST-11173;0,0042;0,7093;0,0908;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11174;0,0007;0,5984;0,8375;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11175;0,0031;0,5608;0,207;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11176;0,0002;0,5459;0,0947;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11177;0,0392;0,5888;0,6808;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11178;0,0017;0,6432;0,112;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11179;0,0059;0,528;0,2198;Düşük Risk (Güvenli);Düşük Kredi Kayıt Notu
+MST-11180;0,0007;0,6005;0,0222;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11181;0,0012;0,5776;0,1116;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11182;0,0144;0,5707;0,2988;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11183;0,0306;0,624;0,2623;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11184;0,0291;0,6437;0,0469;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11185;0,0004;0,612;0,2925;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11186;0,0014;0,5683;0,3824;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11187;0,002;0,6048;0,0158;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11188;0,4813;0,6084;0,1173;Kritik Risk (Aksiyon Gerekli);Geçmiş Ödeme Gecikmesi
+MST-11189;0,0909;0,612;0,2077;Yüksek Risk;Geçmiş Ödeme Gecikmesi
+MST-11190;0,0006;0,6464;0,1004;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11191;0,0058;0,6261;0,636;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11192;0,0002;0,6088;0,2633;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11193;0,0646;0,6272;0,0673;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11194;0,0005;0,6232;0,048;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11195;0,0022;0,576;0,0536;Düşük Risk (Güvenli);Geçmiş Ödeme Gecikmesi
+MST-11196;0,0035;0,75;0,088;Düşük Risk (Güvenli);Düşük Teminat Karşılama
+MST-11197;0,0045;0,5776;0,0584;Düşük Risk (Güvenli);Dengeli Finansal Profil
+MST-11198;0,069;0,683;0,0802;Orta Risk;Geçmiş Ödeme Gecikmesi
+MST-11199;0,0019;0,6085;0,0315;Düşük Risk (Güvenli);Yüksek Borç / Ciro Kaldıracı
+MST-11200;0,0004;0,5136;0,0476;Düşük Risk (Güvenli);Dengeli Finansal Profil
