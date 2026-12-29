@@ -21,14 +21,14 @@
                   {
                     "value": "LIGHTGBM KREDİ RİSKİ MODELİ & MAKROEKONOMİK STRES TESTİ SİMÜLATÖRÜ",
                     "textStyle": {
-                      "fontFamily": "Segoe UI",
                       "fontWeight": "bold",
+                      "fontFamily": "Segoe UI",
                       "fontSize": "14pt",
-                      "color": "#0F172A"
+                      "color": "#0f172a"
                     }
                   }
                 ],
-                "horizontalTextAlignment": "left"
+                "horizontalTextAlignment": "center"
               },
               {
                 "textRuns": [
@@ -41,7 +41,7 @@
                     }
                   }
                 ],
-                "horizontalTextAlignment": "left"
+                "horizontalTextAlignment": "center"
               }
             ]
           }

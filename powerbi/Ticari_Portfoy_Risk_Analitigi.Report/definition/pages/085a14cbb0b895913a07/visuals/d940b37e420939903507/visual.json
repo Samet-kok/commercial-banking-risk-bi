@@ -43,7 +43,7 @@
               },
               "queryRef": "Dim_Subeler.Sube_Adi",
               "nativeQueryRef": "Sube_Adi",
-              "active": true
+              "active": false
             }
           ]
         },
