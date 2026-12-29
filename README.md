@@ -1,6 +1,8 @@
 # Ticari Bankacılık Kredi Riski, Müşteri Kaybı (Churn) ve Şube Kârlılık Simülatörü
 **End-to-End Predictive Business Intelligence (`SQL` + `Python LightGBM` + `Power BI .pbip`)**
 
+![Yönetici Özeti](assets/screenshots/01_yonetici_ozeti.png)
+
 ## 1. İş Problemi (Business Problem)
 Ticari bankacılıkta kredi portföyünü yalnızca toplam kullandırım hacmiyle ölçmek yanıltıcıdır: yüksek faiz marjıyla kullandırılan bir kredi, temerrüt olasılığı (**Probability of Default - PD**) yüksekse bankaya kâr yerine sermaye kaybı yazar.
 
@@ -69,6 +71,10 @@ tek bir interaktif **Power BI Karar Destek Platformunda** birleştirilmiştir.
 ---
 
 ## 5. Rapor Sayfaları ve Analitik Bulgular
+
+| Yönetici Özeti | Risk ve Stres Simülatörü |
+| :---: | :---: |
+| ![Yönetici Özeti](assets/screenshots/01_yonetici_ozeti.png) | ![Risk ve Stres Simülatörü](assets/screenshots/02_risk_stres_simulatoru.png) |
 
 * **Sayfa 1 — Yönetici Özeti (`Executive Summary`):**
   * Toplam **86,27 Milyar TL** kredi hacmi, **%2,96** yasal takipteki kredi oranı (`NPL - 90+ Gün`), yıllık büyüme (`YoY %`) ve aylık şube hedef gerçekleşme performansı izlenir.
