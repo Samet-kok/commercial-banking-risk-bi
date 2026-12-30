@@ -76,6 +76,10 @@ tek bir interaktif **Power BI Karar Destek Platformunda** birleştirilmiştir.
 | :---: | :---: |
 | ![Yönetici Özeti](assets/screenshots/01_yonetici_ozeti.png) | ![Risk ve Stres Simülatörü](assets/screenshots/02_risk_stres_simulatoru.png) |
 
+| Müşteri Risk ve Kredi Detay Karnesi (`Drill-through`) |
+| :---: |
+| ![Müşteri Risk Karnesi](assets/screenshots/03_musteri_risk_karnesi.png) |
+
 * **Sayfa 1 — Yönetici Özeti (`Executive Summary`):**
   * Toplam **86,27 Milyar TL** kredi hacmi, **%2,96** yasal takipteki kredi oranı (`NPL - 90+ Gün`), yıllık büyüme (`YoY %`) ve aylık şube hedef gerçekleşme performansı izlenir.
   * `Field Parameters` ile bölge ve şube sıralamaları tek tıkla *Kredi Hacmi*, *Yıllık Net Faiz Geliri (NII)*, *Beklenen Kredi Kaybı (EL)* ve *Riske Göre Düzeltilmiş Net Kâr* metrikleri arasında dinamik olarak değiştirilebilir; şube çubuklarının üzerine gelindiğinde özel `Tooltip` sayfası üzerinden ürün kırılımı açılır.
